@@ -127,11 +127,7 @@
 }
 
 .catalog-item.siroka {
-  grid-column: auto; /* dřív přes dva sloupce – nechávalo to v mřížce díry */
-}
-
-.catalog-item.siroka .catalog-image-box img {
-  object-fit: contain;
+  grid-column: span 2;
 }
 
 .catalog-item.siroka .catalog-image-box {

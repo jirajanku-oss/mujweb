@@ -445,6 +445,7 @@
           karta.classList.add('siroka');
           box.style.background = barvaOkraje(test);
           srovnejSiroke();
+          naplanujPreskladani();
         }
         else if (r < 0.95) {
           karta.classList.add('vysoka');
@@ -494,7 +495,45 @@
       if (vzor) box.style.height = vzor.offsetHeight + 'px';
     });
   }
-  window.addEventListener('resize', () => requestAnimationFrame(srovnejSiroke));
+  // Široké karty (přes 2 sloupce) by v mřížce nechávaly prázdná místa –
+  // pořadí karet proto přeskládáme tak, aby řádky byly plné (široká karta se posune o kartu dál).
+  let preskladaniCekani = null;
+  function naplanujPreskladani() {
+    clearTimeout(preskladaniCekani);
+    preskladaniCekani = setTimeout(preskladej, 60);
+  }
+  function preskladej() {
+    const mobil = window.matchMedia('(max-width: 768px)').matches;
+    document.querySelectorAll('.catalog-panel').forEach(panel => {
+      const g = panel.querySelector('.catalog-grid');
+      if (!g) return;
+      const h = panel.querySelector('.catalog-hidden-items');
+      let karty = [...g.children, ...(h ? h.children : [])].filter(e => e.classList.contains('catalog-item'));
+      if (!karty.some(k => k.classList.contains('siroka'))) return;
+      karty.forEach((k, i) => { if (k.dataset.poradi === undefined) k.dataset.poradi = i; });
+      if (g.dataset.vid === undefined) g.dataset.vid = g.querySelectorAll('.catalog-item').length;
+      karty.sort((a, b) => a.dataset.poradi - b.dataset.poradi);
+      const styl = getComputedStyle(g);
+      const sloupcu = mobil ? 1 : Math.max(1, styl.gridTemplateColumns.split(' ').filter(Boolean).length);
+      const bunky = k => (!mobil && sloupcu > 1 && k.classList.contains('siroka')) ? 2 : 1;
+      const out = [], cekaji = []; let pos = 0;
+      const vejde = c => (pos % sloupcu) + c <= sloupcu;
+      for (const k of karty) {
+        const c = bunky(k);
+        if (!vejde(c)) { cekaji.push(k); continue; }
+        out.push(k); pos += c;
+        while (cekaji.length && vejde(bunky(cekaji[0]))) { const w = cekaji.shift(); out.push(w); pos += bunky(w); }
+      }
+      cekaji.forEach(w => { if (!vejde(bunky(w))) pos += sloupcu - (pos % sloupcu); out.push(w); pos += bunky(w); });
+      const cil = Math.ceil((+g.dataset.vid || 6) / sloupcu) * sloupcu;
+      let soucet = 0, i = 0;
+      for (; i < out.length; i++) { const c = bunky(out[i]); if (h && soucet + c > cil) break; soucet += c; }
+      out.slice(0, i).forEach(k => g.appendChild(k));
+      if (h) out.slice(i).forEach(k => h.appendChild(k));
+    });
+    srovnejSiroke();
+  }
+  window.addEventListener('resize', () => { requestAnimationFrame(srovnejSiroke); naplanujPreskladani(); });
   document.addEventListener('click', e => { if (e.target.closest('.catalog-tab, .catalog-toggle-wrap button')) setTimeout(srovnejSiroke, 60); });
 
   let cekani = null;
