@@ -363,7 +363,7 @@
     if (p.materialy && p.materialy.size && typeof textMaterialu === 'function') radky.push([tr('material'), textMaterialu(p)]);
     if (p.vaha) radky.push([tr('vaha'), typeof textVaha === 'function' ? textVaha(p.vaha) : p.vaha]);
     if (p.vyrobce) radky.push([tr('vyrobce'), p.vyrobce]);
-    radky.push([tr('kod'), p.kodZobrazeny || p.kod]);
+    if (p.kodZobrazeny || p.kod) radky.push([tr('kod'), p.kodZobrazeny || p.kod]);
     return `
       <h4>${H(nazev(p))}</h4>
       <dl>${radky.map(([a, b]) => `<dt>${H(a)}</dt><dd>${H(b)}</dd>`).join('')}</dl>
@@ -717,7 +717,7 @@
   function radekHTML(r, idx, ovladani) {
     const u = udaje(r);
     const d = dostupnost(r.q, u.skladem);
-    const meta = [`${tr('kod')} ${u.kod}`];
+    const meta = u.kod ? [`${tr('kod')} ${u.kod}`] : [];
     if (r.vel !== null && r.vel !== undefined) meta.unshift(`${tr('velikost')} ${velTxt(r.vel)}`);
     const cenaRadku = u.czk === null || u.czk === undefined ? tr('naDotaz') : mena(u.czk * r.q, u.eur !== null && u.eur !== undefined ? u.eur * r.q : null);
     return `
@@ -937,10 +937,11 @@
       const dd = dostupnost(r.q, u.skladem);
       const cena = u.czk === null || u.czk === undefined ? 'cena na dotaz'
         : `${kc(u.czk)}/ks = ${kc(u.czk * r.q)}${u.eur !== null && u.eur !== undefined ? ` (${u.eur * r.q} €)` : ''}`;
-      return `${r.q}× ${u.nazevCs}${u.p ? ' (' + u.p.kategorie + ')' : ''} – kód ${u.kod}${r.vel !== null && r.vel !== undefined ? ` – velikost ${r.vel}` : ''} – ${cena} – ${dd.cs}`;
+      return `${r.q}× ${u.nazevCs}${u.p ? ' (' + u.p.kategorie + ')' : ''} – kód ${u.kod || ('není, fotka ' + ((u.p && u.p.obrazek) || '?'))}${r.vel !== null && r.vel !== undefined ? ` – velikost ${r.vel}` : ''} – ${cena} – ${dd.cs}`;
     }).join('\n');
     const adresa = c.d.adresa ? `${f.ulice}, ${f.psc} ${f.mesto}` : '— (osobní převzetí)';
-    const celkemCs = `${kc(c.czkCelkem)} (${c.eurCelkem} €)${c.dleDohody ? ' + doprava dle dohody' : ''}`;
+    const polozkyNaDotaz = kosik.some(r => { const u = udaje(r); return u.czk === null || u.czk === undefined; });
+    const celkemCs = `${kc(c.czkCelkem)} (${c.eurCelkem} €)${c.dleDohody ? ' + doprava dle dohody' : ''}${polozkyNaDotaz ? ' + ŠPERKY NA DOTAZ – cenu doplň v potvrzení' : ''}`;
 
     btn.disabled = true;
     btn.textContent = tr('odesilam');

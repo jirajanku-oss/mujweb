@@ -3129,8 +3129,8 @@
         if (sloupecSkupiny === 0 && typeof r[0] === 'string' && !prazdne(r[0])) skupina = r[0].trim();
 
         const kod = val(S.kod);
-        if (prazdne(kod)) continue;               // prázdné řádky, součty apod.
-        const kodStr = String(kod).trim();
+        if (prazdne(kod) && prazdne(val(S.nazev))) continue;   // prázdné řádky, součty apod.
+        const kodStr = prazdne(kod) ? '' : String(kod).trim();   // šperk bez kódu se pozná podle fotky
         // Stejný kód (model) může mít víc různých šperků – bez velikosti je rozliší fotka.
         // Řádky prstenu se stejným kódem a různými velikostmi se dál spojí do jednoho šperku.
         const fotkaRadku = text(S.web);
@@ -3172,7 +3172,7 @@
         p.kodZobrazeny = p.kodWeb ? p.kodWeb.replace(OBRAZEK_RE, '') : p.kod;
         p.jePrsten = p.velikosti.size > 0;   // prsten bez vyplněné velikosti jde objednat bez výběru
       });
-      const kompletni = p => p.nazev && p.obrazek && p.czk !== null;
+      const kompletni = p => p.nazev && p.obrazek;   // bez ceny se ukáže jako „Cena na dotaz“
       return { nazev: nazevListu, polozky: ZOBRAZOVAT_JEN_KOMPLETNI ? polozky.filter(kompletni) : polozky };
     }
 
