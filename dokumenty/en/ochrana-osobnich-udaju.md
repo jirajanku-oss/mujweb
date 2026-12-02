@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective from October 13, 2026
+Effective from December 2, 2026
 
 We process your personal data in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council (GDPR) and the Czech Personal Data Processing Act (Act No. 110/2019 Coll.). Below we explain what data we collect, why, how long we keep it, who we share it with and what rights you have.
 
@@ -33,10 +33,10 @@ We do not sell your data. We share it only with recipients who help us operate t
 - Google Ireland Limited – our email service provider and the provider of the Google Analytics traffic measurement service (which is only enabled with your consent),
 - Cloudflare, Inc. – a network from which a technical library used by the website is loaded (it only sees your IP address and browser information),
 - Intuition Machines, Inc. (hCaptcha service) – the “I am human” check when a form is submitted (it processes your IP address and technical data about your device),
-- Czech Post (Česká pošta, s.p.) – delivery of the shipment (name, address, phone number, email),
+- Packeta Group s.r.o. and Czech Post (Česká pošta, s.p.) – delivery of the shipment (name, address, phone number, email),
 - public authorities, where required by law.
 
-Some of these providers (in particular GitHub, Google, Web3Forms, Cloudflare and hCaptcha) may process data outside the European Union, mainly in the USA. Such transfers are based on a European Commission adequacy decision (EU–US Data Privacy Framework) or on standard contractual clauses approved by the Commission.
+Some of these providers (in particular Cloudflare, Google, Web3Forms and hCaptcha) may process data outside the European Union, mainly in the USA. Such transfers are based on a European Commission adequacy decision (EU–US Data Privacy Framework) or on standard contractual clauses approved by the Commission.
 
 ## 4. Your rights
 

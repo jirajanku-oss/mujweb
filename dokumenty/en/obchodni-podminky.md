@@ -1,6 +1,6 @@
 # General Terms and Conditions
 
-Valid and effective from October 13, 2026
+Valid and effective from December 2, 2026
 
 ## 1. Introductory provisions
 
@@ -14,7 +14,7 @@ Email: %EMAIL%, phone: %TELEFON%
 
 1.3. The Buyer is the person who enters into a purchase contract or a contract for work with the Seller (the “Buyer”). A Buyer who acts outside the scope of their business activity is a consumer. Provisions marked as applying to consumers apply to consumers only. Article 10 also applies to Buyers who are entrepreneurs.
 
-1.4. The contract may be concluded in Czech or, by agreement, in English. The Seller archives the concluded contract (i.e. the Seller’s offer and its acceptance by the Buyer) in electronic form. The contract is not accessible to third parties; the Buyer has it available in their email correspondence.
+1.4. The contract may be concluded in Czech or, by agreement, in English. The Seller archives the concluded contract (i.e. the Buyer’s order and its confirmation by the Seller) in electronic form. The contract is not accessible to third parties; the Buyer has it available in their email correspondence.
 
 1.5. The [Complaints Procedure](#dokument-reklamacni-rad) and the [information and form for withdrawal from the contract](#dokument-odstoupeni-od-smlouvy) form an integral part of these Terms.
 
@@ -26,11 +26,11 @@ Email: %EMAIL%, phone: %TELEFON%
 
 2.3. The availability information (“ready to ship” / “made to order”) is based on the Seller’s records. The Seller updates these records regularly; however, it cannot be ruled out that an item has meanwhile been sold to another customer.
 
-2.4. The Buyer expresses interest in goods by sending a non-binding inquiry via the form on the website, by email or by telephone. Sending an inquiry does not conclude a contract and does not create any obligation to pay.
+2.4. The Buyer orders goods through the shopping cart on the website. In the order, the Buyer selects the goods (and the size for rings), the delivery country, the delivery and payment method, and fills in their contact and delivery details. Before sending, the Buyer can check and correct all details; the order is sent with the button “Order with obligation to pay”. Goods can also be ordered or requested by email or telephone.
 
-2.5. The Seller responds to the inquiry with an offer sent by email. The offer contains, in particular, a description of the goods, the total price, delivery costs, the payment method, the delivery time, any advance payment required and a link to these Terms. The offer is valid for 7 days unless stated otherwise.
+2.5. A submitted order is a proposal to conclude a purchase contract. The Seller confirms the order to the Buyer by email without undue delay. The confirmation contains a summary of the order, the total price including delivery, payment details and the dispatch date; for made-to-order goods also the production time and any advance payment. If the Seller cannot confirm the order (e.g. because the piece has meanwhile been sold), the Seller informs the Buyer without undue delay.
 
-2.6. The contract is concluded at the moment the Buyer accepts the offer, either by replying to the email containing the offer or by paying the price or advance payment in accordance with the offer. In the offer, the Seller expressly informs the Buyer that by accepting it the Buyer undertakes to pay the price. Before accepting the offer, the Buyer may check all details and ask for them to be corrected.
+2.6. The purchase contract is concluded when the Seller confirms the order by email. For delivery abroad, where the Seller states the shipping price only in the confirmation, and for requests sent by email or telephone, the contract is concluded only when the Buyer agrees to the price confirmed by the Seller by replying to the email or by paying it.
 
 2.7. In the event of an obvious error in the price (e.g. a typing or technical error), the Seller is not obliged to deliver the goods at the incorrect price. In such a case, the Seller will offer the Buyer the correct price or withdraw from the contract and refund everything the Buyer has paid.
 
@@ -38,18 +38,18 @@ Email: %EMAIL%, phone: %TELEFON%
 
 ## 3. Price and payment terms
 
-3.1. Prices are stated in Czech crowns (CZK). %DPH_TEXT% Prices in euros are indicative only; the binding price is the one stated in the offer (in CZK or, by agreement, in EUR).
+3.1. Prices are stated in Czech crowns (CZK) and are final. %DPH_TEXT% Prices in euros are converted at the Seller’s exchange rate; for orders placed in euros, the euro price stated in the order applies.
 
 3.2. The purchase price may be paid as follows:
 - by bank transfer in advance to account %UCET% (IBAN %IBAN%),
-- cash on delivery when shipped by Czech Post,
-- in cash or by payment card upon personal collection.
+- cash on delivery (when delivered by Packeta or Czech Post),
+- in cash upon personal collection.
 
-Any cash-on-delivery fee is stated in the offer.
+The cash-on-delivery fee is shown in the cart before the order is sent.
 
 3.3. When paying by bank transfer, the price is due within 7 days of the conclusion of the contract. The price is deemed paid when the amount is credited to the Seller’s account. If the Buyer fails to pay the price even within an additional period of 7 days, the Seller may withdraw from the contract.
 
-3.4. For custom-made jewelry, the Seller is entitled to request an advance payment before production begins. The amount of the advance payment is always stated in the offer. The remaining part of the price is due before the finished piece is dispatched or upon personal collection.
+3.4. For custom-made jewelry, the Seller is entitled to request an advance payment before production begins. The amount of the advance payment is always stated in the order confirmation (or in the offer). The remaining part of the price is due before the finished piece is dispatched or upon personal collection.
 
 3.5. The Seller issues the proof of payment (invoice) in electronic form and sends it to the Buyer by email.
 
@@ -61,13 +61,14 @@ Any cash-on-delivery fee is stated in the offer.
 
 | Delivery method | Price |
 |---|---|
-| Personal collection (place and time by prior arrangement) | free of charge |
-| Czech Post – insured parcel | according to Czech Post rates, stated in the offer |
-| Other countries | by arrangement, stated in the offer |
+| Personal collection in Přepeře near Turnov (time by prior arrangement) | free of charge |
+| Packeta – home delivery (Czech Republic, Slovakia) | shown in the cart |
+| Czech Post – parcel to hand (Czech Republic) | shown in the cart |
+| Delivery abroad | stated by the Seller in the order confirmation |
 
-The Seller ships jewelry exclusively as insured parcels. The shipping price depends on the weight and value of the parcel and is always stated in the offer, i.e. before the contract is concluded.
+The shipping price is always shown in the cart before the order is sent, or for shipments abroad in the order confirmation – i.e. always before the contract is concluded. The Seller ships jewelry as insured parcels.
 
-4.2. The Seller dispatches goods marked as “ready to ship” within 3 working days of receiving the payment (for cash on delivery, within 3 working days of the conclusion of the contract). The production time for custom-made jewelry depends on the complexity of the order and is always stated in the offer. Unless agreed otherwise, the Seller delivers the goods to a consumer no later than 30 days after the conclusion of the contract.
+4.2. The Seller dispatches goods marked as “ready to ship” within 3 working days of receiving the payment (for cash on delivery, within 3 working days of the conclusion of the contract). The production time for custom-made jewelry depends on the complexity of the order and is always stated in the order confirmation (or in the offer). Unless agreed otherwise, the Seller delivers the goods to a consumer no later than 30 days after the conclusion of the contract.
 
 4.3. The Buyer is obliged to accept the goods. If, for reasons on the Buyer’s side, the goods have to be delivered repeatedly or in a manner other than agreed, the Buyer bears the resulting costs. If the Buyer does not collect the shipment, the Seller may withdraw from the contract and claim reimbursement of the shipping costs.
 
@@ -85,7 +86,7 @@ The Seller ships jewelry exclusively as insured parcels. The shipping price depe
 - goods made to the consumer’s specifications or clearly personalized according to their wishes – typically jewelry made to order based on individual requirements (own design, choice of a specific stone, use of a stone supplied by the Buyer, engraving, resizing a ring on request),
 - earrings supplied in sealed packaging which the consumer has unsealed and which cannot be returned for hygiene reasons.
 
-If one of these exceptions applies to particular goods, the Seller will point this out in the offer.
+If one of these exceptions applies to particular goods, the Seller will point this out next to the piece on the website or before confirming the order.
 
 5.3. Withdrawal may be made by any unequivocal statement – using the [Withdraw from the contract](#odstoupit) button on the website, by email to %EMAIL%, by letter to the Seller’s address, or using the [model withdrawal form](#dokument-odstoupeni-od-smlouvy). The Seller will confirm receipt of the withdrawal by email without undue delay.
 
@@ -103,13 +104,13 @@ Rights arising from defective performance (complaints) are governed by the [Comp
 
 ## 7. Product and safety information
 
-7.1. The jewelry is made for the Seller by partner goldsmiths and placed on the market under the Seller’s name. Unless stated otherwise for a particular piece, the manufacturer is therefore the Seller: %JMENO%, %ADRESA%, %EMAIL%. Each piece has its own code, which is stated in the inquiry and in the offer.
+7.1. The jewelry is made for the Seller by partner goldsmiths and placed on the market under the Seller’s name. Unless stated otherwise for a particular piece, the manufacturer is therefore the Seller: %JMENO%, %ADRESA%, %EMAIL%. Each piece has its own code, which is shown next to it on the website and in the order.
 
-7.2. The jewelry is made of sterling silver (Ag 925) or 14-karat gold (Au 585). Silver jewelry may have a surface finish – rhodium plating or gold plating. The material of a particular piece is stated next to it on the website; the Seller also states the material and surface finish in the offer. Jewelry made of precious metals bears a hallmark in accordance with the Czech Hallmarking Act where required by law.
+7.2. The jewelry is made of sterling silver (Ag 925) or 14-karat gold (Au 585). Silver jewelry may have a surface finish – rhodium plating or gold plating. The material of a particular piece is stated next to it on the website; the Seller also states the material and surface finish in the order confirmation. Jewelry made of precious metals bears a hallmark in accordance with the Czech Hallmarking Act where required by law.
 
 7.3. Safety warning: jewelry contains small parts – keep it out of the reach of small children (risk of swallowing or inhalation). If skin irritation occurs, stop wearing the piece.
 
-7.4. Jewelry care: protect the jewelry from impacts, falls and pressure, from chemicals (cleaning agents, chlorine in swimming pools, perfumes, cosmetics) and from sudden changes in temperature. Take your jewelry off before sports, manual work and cleaning. Moldavite is softer than garnet and scratches more easily – store your pieces separately. Silver naturally tarnishes; clean it with a soft silver-polishing cloth. Surface finishes (rhodium or gold plating) gradually wear off with use and can be renewed by a goldsmith.
+7.4. Jewelry care: protect the jewelry from impacts, falls and pressure, from chemicals (cleaning agents, chlorine in swimming pools, perfumes, cosmetics) and from sudden changes in temperature. Take your jewelry off before sports, manual work and cleaning. Moldavite is softer than Czech garnet and scratches more easily – store your pieces separately. Silver naturally tarnishes; clean it with a soft silver-polishing cloth. Surface finishes (rhodium or gold plating) gradually wear off with use and can be renewed by a goldsmith.
 
 ## 8. Handling of complaints and out-of-court dispute resolution
 
