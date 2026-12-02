@@ -5,6 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brusičství Janků – Jiří Janků, brusič drahých kamenů</title>
+  <meta name="description" content="Ručně vyráběné šperky s českými granáty a vltavíny z rodinné dílny v Přepeřích u Turnova. Stříbro 925, dárková krabička, doprava po Česku i do zahraničí.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Brusičství Janků – šperky s českými granáty a vltavíny">
+  <meta property="og:description" content="Ručně vyráběné šperky s českými granáty a vltavíny z rodinné dílny v Přepeřích u Turnova.">
   <link rel="icon" type="image/png" href="favicon.png">
 
   <!-- Google tag (gtag.js) – Google Analytics s režimem souhlasu (Consent Mode v2).
@@ -1732,6 +1736,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="eshop.css">
 </head>
 
 <body>
@@ -2090,7 +2095,7 @@
         "karta.kod": "Kód",
         "karta.vaha": "Váha",
         "karta.vyrobce": "Výrobce",
-        "karta.rozmer": "Rozměr motivu",
+        "karta.rozmer": "Rozměr motivu (výška × šířka)",
         "karta.velikost": "Velikost",
         "karta.vyberte": "Vyberte velikost",
         "karta.napoveda": "Velikost = obvod prstu v mm",
@@ -2247,7 +2252,7 @@
         "karta.kod": "Code",
         "karta.vaha": "Weight",
         "karta.vyrobce": "Manufacturer",
-        "karta.rozmer": "Motif size",
+        "karta.rozmer": "Motif size (H × W)",
         "karta.velikost": "Size",
         "karta.vyberte": "Select size",
         "karta.napoveda": "Size = finger circumference in mm",
@@ -2404,7 +2409,7 @@
         "karta.kod": "Art.-Nr.",
         "karta.vaha": "Gewicht",
         "karta.vyrobce": "Hersteller",
-        "karta.rozmer": "Motivgröße",
+        "karta.rozmer": "Motivgröße (H × B)",
         "karta.velikost": "Größe",
         "karta.vyberte": "Größe wählen",
         "karta.napoveda": "Größe = Fingerumfang in mm",
@@ -2561,7 +2566,7 @@
         "karta.kod": "Kód",
         "karta.vaha": "Hmotnosť",
         "karta.vyrobce": "Výrobca",
-        "karta.rozmer": "Rozmer motívu",
+        "karta.rozmer": "Rozmer motívu (výška × šírka)",
         "karta.velikost": "Veľkosť",
         "karta.vyberte": "Vyberte veľkosť",
         "karta.napoveda": "Veľkosť = obvod prsta v mm",
@@ -2718,7 +2723,7 @@
         "karta.kod": "Kod",
         "karta.vaha": "Waga",
         "karta.vyrobce": "Producent",
-        "karta.rozmer": "Rozmiar motywu",
+        "karta.rozmer": "Rozmiar motywu (wys. × szer.)",
         "karta.velikost": "Rozmiar",
         "karta.vyberte": "Wybierz rozmiar",
         "karta.napoveda": "Rozmiar = obwód palca w mm",
@@ -2844,7 +2849,7 @@
       instagram: 'jankustones',
       ucet: '2664482005/5500',
       iban: 'CZ73 5500 0000 0026 6448 2005',
-      hosting: 'GitHub, Inc. (GitHub Pages), USA'   // při změně hostingu přepište, propíše se do GDPR
+      hosting: 'Cloudflare, Inc. (Cloudflare Pages), USA'   // při změně hostingu přepište, propíše se do GDPR
     };
 
     // ---- JAZYKY ----
@@ -2912,7 +2917,8 @@
       rhodiovano: { cs: 'rhodiováno', en: 'rhodium-plated', de: 'rhodiniert', sk: 'ródiované', pl: 'rodowane' },
       zlaceno:    { cs: 'zlaceno', en: 'gold-plated', de: 'vergoldet', sk: 'pozlátené', pl: 'złocone' },
       vltavin:    { cs: 'Vltavín', en: 'Moldavite', de: 'Moldavit', sk: 'Vltavín', pl: 'Mołdawit' },
-      granat:     { cs: 'Granát', en: 'Garnet', de: 'Granat', sk: 'Granát', pl: 'Granat' }
+      granat:     { cs: 'Český granát', en: 'Czech garnet', de: 'Böhmischer Granat', sk: 'Český granát', pl: 'Czeski granat' },
+      zirkon:     { cs: 'Zirkony', en: 'Zirconia', de: 'Zirkonia', sk: 'Zirkóny', pl: 'Cyrkonie' }
     };
     // Za zaškrtnuté se považuje: X, x, ✓, ✔, ☑, ANO, PRAVDA/TRUE, 1 (nebo zaškrtávací políčko v Excelu)
     const jeZaskrtnuto = v => v === true || /^(x|✓|✔|☑|ano|a|pravda|true|yes|1)$/i.test(String(v ?? '').trim());
@@ -3086,12 +3092,12 @@
 
     // Zpracuje jeden list tabulky (pole řádků) na seznam položek
     function zpracujList(nazevListu, radky) {
-      const hi = radky.findIndex(r => r && r.some(c => norm(c) === 'kod'));
+      const hi = radky.findIndex(r => r && r.some(c => norm(c) === 'kod') && r.some(c => norm(c) === 'nazev'));
       if (hi < 0) return null;
       const hlavicka = radky[hi].map(normKlic);
       const sl = n => hlavicka.indexOf(n);
       const S = {
-        kod: sl('kod'), kodWeb: sl('kodweb'), web: sl('web'),
+        kod: sl('kod'), kodWeb: sl('kodweb'), web: sl('web') >= 0 ? sl('web') : sl('fotka'),
         czk: sl('cenaczk'), eur: sl('cenaeur'), vaha: sl('vaha'),
         velikost: sl('velikost'), mnozstvi: sl('mnozstvi'),
         nazev: sl('nazev'), popis: sl('popis'), vyrobce: sl('vyrobce'),
@@ -3125,12 +3131,15 @@
         const kod = val(S.kod);
         if (prazdne(kod)) continue;               // prázdné řádky, součty apod.
         const kodStr = String(kod).trim();
-        const klic = skupina + '|' + kodStr;
+        // Stejný kód (model) může mít víc různých šperků – bez velikosti je rozliší fotka.
+        // Řádky prstenu se stejným kódem a různými velikostmi se dál spojí do jednoho šperku.
+        const fotkaRadku = text(S.web);
+        const klic = skupina + '|' + kodStr + (cislo(val(S.velikost)) === null && fotkaRadku ? '|' + fotkaRadku : '');
 
         let p = mapa.get(klic);
         if (!p) {
           p = {
-            kategorie: nazevListu, skupina, kod: kodStr, kodWeb: '', obrazek: '',
+            kategorie: nazevListu, skupina, kod: kodStr, uid: klic, kodWeb: '', obrazek: '',
             nazev: '', popis: '', nazvy: {}, popisy: {}, vyrobce: '', rozmer: '', materialy: new Set(), czk: null, eur: null, vaha: '',
             velikosti: new Map(), skladem: 0
           };
@@ -3161,7 +3170,7 @@
       polozky.forEach(p => {
         if (p.eur === null && p.czk !== null && kurz) p.eur = Math.ceil(p.czk / kurz / 5) * 5;
         p.kodZobrazeny = p.kodWeb ? p.kodWeb.replace(OBRAZEK_RE, '') : p.kod;
-        p.jePrsten = p.velikosti.size > 0 || /prsten/i.test(nazevListu);
+        p.jePrsten = p.velikosti.size > 0;   // prsten bez vyplněné velikosti jde objednat bez výběru
       });
       const kompletni = p => p.nazev && p.obrazek && p.czk !== null;
       return { nazev: nazevListu, polozky: ZOBRAZOVAT_JEN_KOMPLETNI ? polozky.filter(kompletni) : polozky };
@@ -3293,7 +3302,7 @@
           <div class="catalog-image-box">${obrazek}</div>
           <h3>${esc(nazev)}</h3>
           ${p.materialy.size ? `<div class="item-material">${esc(textMaterialu(p))}</div>` : ''}
-          ${p.rozmer ? `<div class="item-weight">${esc(t('karta.rozmer'))}: ${esc(textRozmeru(p.rozmer))}</div>` : ''}
+          <!-- rozměr motivu je v okně „i“ (eshop.js) -->
           ${pop ? `<p class="item-desc">${esc(pop)}</p>` : ''}
           ${p.vaha ? `<div class="item-weight">${esc(t('karta.vaha'))}: ${esc(textVaha(p.vaha))}</div>` : ''}
           ${p.vyrobce ? `<div class="item-maker">${esc(t('karta.vyrobce'))}: ${esc(p.vyrobce)}</div>` : ''}
@@ -3982,6 +3991,7 @@
     nactiKatalog();
     zpracujAdresu();
   </script>
+  <script src="eshop.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,768 @@
+/* =====================================================================
+   E-SHOP DOPLNĚK – galerie fotek, tlačítko Info a košík
+   Používá barvy a písma z hlavní stránky (index.html).
+   ===================================================================== */
+
+/* ---------- GALERIE FOTEK V KARTĚ ---------- */
+.catalog-image-box {
+  position: relative;
+}
+
+.gal {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.gal-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gal-track::-webkit-scrollbar {
+  display: none;
+}
+
+.gal-track img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  scroll-snap-align: center;
+  display: block;
+}
+
+.gal-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--cream-dark);
+  background: rgba(250, 247, 242, 0.92);
+  color: var(--garnet-dark);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  opacity: 0;
+  transition: opacity 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.gal-arrow svg {
+  width: 12px;
+  height: 12px;
+}
+
+.gal-prev { left: 8px; }
+.gal-next { right: 8px; }
+
+.catalog-item:hover .gal-arrow,
+.gal-arrow:focus-visible {
+  opacity: 1;
+}
+
+.gal-arrow:hover {
+  border-color: var(--garnet);
+  background: white;
+}
+
+.gal-arrow:focus-visible {
+  outline: 2px solid rgba(139, 26, 46, 0.35);
+  outline-offset: 2px;
+}
+
+.gal-arrow[disabled] {
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+.gal-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.gal-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cream-dark);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.gal-dots span.on {
+  background: var(--garnet);
+  transform: scale(1.2);
+}
+
+/* dotykové displeje – šipky vidět vždy */
+@media (hover: none) {
+  .gal-arrow {
+    opacity: 1;
+  }
+}
+
+/* ---------- ŠIROKÁ KARTA (fotka na šířku, např. souprava) ---------- */
+.catalog-grid,
+.catalog-hidden-items {
+  grid-auto-flow: row dense;
+  align-items: start;
+}
+
+.catalog-item.siroka {
+  grid-column: span 2;
+}
+
+.catalog-item.siroka .catalog-image-box {
+  aspect-ratio: auto;
+  height: 340px; /* skutečnou výšku dorovná eshop.js podle běžných karet */
+}
+
+@media (max-width: 768px) {
+  .catalog-item.siroka {
+    grid-column: auto;
+  }
+
+  .catalog-item.siroka .catalog-image-box {
+    height: auto;
+    aspect-ratio: 1600 / 1088;
+  }
+}
+
+/* ---------- TLAČÍTKO INFO + POPIS ---------- */
+.info-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 4;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--cream-dark);
+  background: rgba(250, 247, 242, 0.92);
+  color: var(--garnet);
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0 2px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.info-btn:hover,
+.info-btn[aria-expanded="true"] {
+  background: var(--garnet);
+  border-color: var(--garnet);
+  color: var(--cream);
+}
+
+.info-btn:focus-visible {
+  outline: 2px solid rgba(139, 26, 46, 0.35);
+  outline-offset: 2px;
+}
+
+.info-pop {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: rgba(250, 247, 242, 0.97);
+  padding: 2.6rem 1.4rem 1.4rem;
+  text-align: left;
+  overflow-y: auto;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  font-style: normal;
+  color: var(--text);
+}
+
+.info-pop.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.info-pop h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  color: var(--garnet-dark);
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.info-pop p {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--text);
+  margin-bottom: 0.8rem;
+}
+
+.info-pop dl {
+  font-family: 'EB Garamond', serif;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  border-bottom: 1px solid var(--cream-dark);
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.7rem;
+}
+
+.info-pop dt {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+}
+.info-pop dt:first-child { margin-top: 0; }
+
+.info-pop dd {
+  color: var(--text);
+}
+
+/* materiál pod názvem – menší a tlumeně */
+.catalog-item .item-material {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  letter-spacing: 0.3px;
+  margin-bottom: 0.5rem;
+}
+
+/* popis je teď v okně Info, v kartě se neopakuje */
+.catalog-item .item-desc {
+  display: none;
+}
+
+/* ---------- TLAČÍTKO KOŠÍKU V MENU ---------- */
+.nav-logo { order: 0; min-width: 0; }
+.nav-links { order: 1; margin-left: auto; }
+.nav-cart { order: 2; flex-shrink: 0; }
+.nav-toggle { order: 3; flex-shrink: 0; }
+
+.nav-cart {
+  position: relative;
+  margin-left: 1.4rem;
+  background: none;
+  border: 1px solid var(--cream-dark);
+  height: 40px;
+  padding: 0 14px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.nav-cart:hover {
+  border-color: var(--garnet);
+  color: var(--garnet);
+}
+
+.nav-cart:focus-visible {
+  outline: 2px solid rgba(139, 26, 46, 0.35);
+  outline-offset: 2px;
+}
+
+.nav-cart img {
+  width: 30px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.nav-cart-count {
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--garnet);
+  color: var(--cream);
+  font-family: 'EB Garamond', serif;
+  font-size: 13px;
+  letter-spacing: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+.nav-cart-count[hidden] {
+  display: none;
+}
+
+.nav-cart.bump {
+  animation: kosikBump 0.5s ease;
+}
+
+@keyframes kosikBump {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scale(1.12); }
+}
+
+/* ---------- KOŠÍK (panel zprava) ---------- */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1080;
+  background: rgba(44, 26, 20, 0.5);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.cart-overlay.open {
+  opacity: 1;
+}
+
+.cart-overlay[hidden] {
+  display: none;
+}
+
+.cart-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(480px, 100%);
+  background: var(--cream);
+  border-left: 4px solid var(--garnet);
+  box-shadow: -20px 0 50px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.cart-overlay.open .cart-panel {
+  transform: translateX(0);
+}
+
+.cart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.4rem;
+  border-bottom: 1px solid var(--cream-dark);
+}
+
+.cart-head h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.05rem;
+  letter-spacing: 3px;
+  color: var(--garnet-dark);
+  font-weight: 600;
+}
+
+.cart-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.2rem 1.4rem 1.6rem;
+}
+
+.cart-body:focus {
+  outline: none;
+}
+
+.cart-foot {
+  border-top: 1px solid var(--cream-dark);
+  padding: 1rem 1.4rem 1.2rem;
+  background: var(--cream-mid);
+}
+
+.cart-foot .btn {
+  width: 100%;
+  text-align: center;
+}
+
+.cart-foot .cart-back {
+  margin-top: 0.6rem;
+}
+
+.cart-empty {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 3rem 0 1rem;
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 0.9rem;
+  align-items: start;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--cream-dark);
+}
+
+.cart-row:first-child {
+  padding-top: 0;
+}
+
+.cart-thumb {
+  width: 72px;
+  height: 72px;
+  background: var(--cream-mid);
+  border: 1px solid var(--cream-dark);
+  object-fit: contain;
+  display: block;
+}
+
+.cart-name {
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.cart-meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.cart-avail {
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 0.2rem;
+}
+
+.cart-avail.ok { color: var(--moldavite); }
+.cart-avail.wait { color: var(--garnet); }
+
+.cart-qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--cream-dark);
+  background: white;
+  margin-top: 0.5rem;
+}
+
+.cart-qty button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: var(--text);
+  line-height: 1;
+}
+
+.cart-qty button:hover {
+  color: var(--garnet);
+}
+
+.cart-qty span {
+  min-width: 28px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.cart-right {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+}
+
+.cart-line-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--garnet);
+  white-space: nowrap;
+}
+
+.cart-remove {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  padding: 0;
+  font-family: 'EB Garamond', serif;
+}
+
+.cart-remove:hover {
+  color: var(--garnet);
+}
+
+.cart-sum {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  font-family: 'EB Garamond', serif;
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.cart-sum.total {
+  font-family: 'Cinzel', serif;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  margin: 0.3rem 0 0.9rem;
+}
+
+.cart-sum.total strong {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--garnet);
+  letter-spacing: 0;
+}
+
+.cart-sum small {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.cart-note {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin: 0.8rem 0 0;
+}
+
+/* ---------- OBJEDNÁVKOVÝ FORMULÁŘ V KOŠÍKU ---------- */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.order-form h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 0.6rem;
+}
+
+.order-form .form-row {
+  gap: 0.8rem;
+}
+
+.order-form .form-row.psc {
+  grid-template-columns: 1fr 120px;
+}
+
+.order-choice {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.order-choice label {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.7rem;
+  align-items: start;
+  background: white;
+  border: 1px solid var(--cream-dark);
+  padding: 0.7rem 0.9rem;
+  cursor: pointer;
+  font-family: 'EB Garamond', serif;
+  font-size: 1rem;
+  line-height: 1.35;
+  transition: border-color 0.2s;
+}
+
+.order-choice label:hover {
+  border-color: var(--garnet-light);
+}
+
+.order-choice label:has(input:checked) {
+  border-color: var(--garnet);
+  box-shadow: inset 3px 0 0 var(--garnet);
+}
+
+.order-choice label.disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.order-choice input {
+  margin-top: 4px;
+  accent-color: var(--garnet);
+}
+
+.order-choice small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.order-choice .price {
+  white-space: nowrap;
+  color: var(--text-muted);
+}
+
+.order-check {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  font-family: 'EB Garamond', serif;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.order-check input {
+  margin-top: 5px;
+  accent-color: var(--garnet);
+}
+
+.order-check a,
+.cart-body a {
+  color: var(--garnet);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.order-form .field-error {
+  border-color: var(--garnet) !important;
+}
+
+.order-summary {
+  background: white;
+  border: 1px solid var(--cream-dark);
+  padding: 0.9rem 1rem;
+}
+
+.order-summary .cart-sum {
+  font-size: 0.95rem;
+}
+
+.order-done h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: var(--moldavite);
+  margin-bottom: 0.8rem;
+}
+
+.order-done p {
+  margin-bottom: 0.9rem;
+  line-height: 1.6;
+}
+
+.order-done .order-no {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+  color: var(--garnet-dark);
+}
+
+/* ---------- KRÁTKÉ OZNÁMENÍ „PŘIDÁNO“ ---------- */
+.cart-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 1070;
+  transform: translate(-50%, 20px);
+  opacity: 0;
+  visibility: hidden;
+  background: var(--text);
+  color: var(--cream);
+  padding: 0.75rem 0.9rem 0.75rem 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  font-family: 'EB Garamond', serif;
+  font-size: 1rem;
+  transition: opacity 0.25s, transform 0.25s, visibility 0.25s;
+  max-width: calc(100% - 2rem);
+}
+
+.cart-toast.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.cart-toast button {
+  background: var(--garnet);
+  color: var(--cream);
+  border: none;
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 9px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+body.cart-otevreny {
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .nav-links { margin-left: 0; }
+  .nav-cart {
+    margin-left: auto;
+    margin-right: 0;
+    padding: 0 6px;
+    gap: 5px;
+    border: none;
+  }
+  .nav-cart img { width: 26px; }
+  .nav-cart-label { display: none; }
+  .cart-head, .cart-body, .cart-foot { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .order-form .form-row.psc { grid-template-columns: 1fr 110px; }
+}
+
+/* úzké telefony – aby se vešlo logo, košík i menu */
+@media (max-width: 420px) {
+  nav { padding: 0 0.4rem 0 1rem; }
+  .nav-logo { font-size: 12px; letter-spacing: 2px; gap: 6px; }
+  .nav-logo-image { margin-right: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gal-track { scroll-behavior: auto; }
+  .cart-panel, .cart-overlay, .info-pop, .cart-toast { transition: none; }
+}
+
+.info-pop p.info-tail{font-family:'EB Garamond',serif;font-size:.82rem;font-style:normal;color:var(--text-muted);line-height:1.45}
