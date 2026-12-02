@@ -1,6 +1,6 @@
 # Všeobecné obchodní podmínky
 
-Platné a účinné od 13. 10. 2026
+Platné a účinné od 2. 12. 2026
 
 ## 1. Úvodní ustanovení
 
@@ -14,7 +14,7 @@ E-mail: %EMAIL%, telefon: %TELEFON%
 
 1.3. Kupujícím je osoba, která s prodávajícím uzavírá kupní smlouvu nebo smlouvu o dílo (dále jen „kupující“). Kupující, který jedná mimo rámec své podnikatelské činnosti, je spotřebitelem. Ustanovení označená jako platná pro spotřebitele se použijí pouze na spotřebitele. Pro kupující, kteří jsou podnikateli, platí navíc článek 10.
 
-1.4. Smlouvu lze uzavřít v českém jazyce, po dohodě i v jazyce anglickém. Uzavřenou smlouvu (tj. nabídku prodávajícího a její přijetí kupujícím) prodávající archivuje v elektronické podobě. Smlouva není přístupná třetím osobám, kupující ji má k dispozici ve své e-mailové korespondenci.
+1.4. Smlouvu lze uzavřít v českém jazyce, po dohodě i v jazyce anglickém. Uzavřenou smlouvu (tj. objednávku kupujícího a její potvrzení prodávajícím) prodávající archivuje v elektronické podobě. Smlouva není přístupná třetím osobám, kupující ji má k dispozici ve své e-mailové korespondenci.
 
 1.5. Nedílnou součástí těchto podmínek jsou [Reklamační řád](#dokument-reklamacni-rad) a [poučení a formulář pro odstoupení od smlouvy](#dokument-odstoupeni-od-smlouvy).
 
@@ -26,11 +26,11 @@ E-mail: %EMAIL%, telefon: %TELEFON%
 
 2.3. Údaj o dostupnosti („ihned k odeslání“ / „na zakázku“) vychází z evidence prodávajícího. Prodávající ji pravidelně aktualizuje, nelze však vyloučit, že bude kus mezitím prodán jinému zákazníkovi.
 
-2.4. Kupující projevuje zájem o zboží nezávaznou poptávkou – přes formulář na webu, e-mailem nebo telefonicky. Odesláním poptávky smlouva nevzniká a kupujícímu nevzniká povinnost platit.
+2.4. Kupující objednává zboží prostřednictvím košíku na webu. V objednávce zvolí zboží (u prstenů velikost), zemi doručení, způsob dopravy a platby a vyplní své kontaktní a doručovací údaje. Před odesláním může všechny údaje zkontrolovat a opravit; objednávku odešle tlačítkem „Objednat s povinností platby“. Zboží lze objednat nebo poptat také e-mailem či telefonicky.
 
-2.5. Na poptávku prodávající odpoví nabídkou zaslanou e-mailem. Nabídka obsahuje zejména označení zboží, celkovou cenu, náklady na dopravu, způsob platby, dodací lhůtu, případnou výši zálohy a odkaz na tyto podmínky. Nabídka platí 7 dní, pokud v ní není uvedeno jinak.
+2.5. Odeslaná objednávka je návrhem na uzavření kupní smlouvy. Prodávající kupujícímu bez zbytečného odkladu potvrdí objednávku e-mailem. Potvrzení obsahuje shrnutí objednávky, celkovou cenu včetně dopravy, platební údaje a termín odeslání, u zboží „na zakázku“ také termín výroby a případnou výši zálohy. Nemůže-li prodávající objednávku potvrdit (např. proto, že kus byl mezitím prodán), kupujícího o tom bez zbytečného odkladu informuje.
 
-2.6. Smlouva je uzavřena okamžikem, kdy kupující nabídku přijme, a to odpovědí na e-mail s nabídkou nebo uhrazením ceny či zálohy podle nabídky. Prodávající v nabídce kupujícího výslovně upozorní, že jejím přijetím se kupující zavazuje zaplatit cenu. Před přijetím nabídky může kupující zkontrolovat všechny údaje a požádat o jejich opravu.
+2.6. Kupní smlouva je uzavřena okamžikem, kdy prodávající objednávku potvrdí e-mailem. U doručení do zahraničí, kde cenu dopravy sdělí prodávající až v potvrzení, a u poptávky zaslané e-mailem nebo telefonicky je smlouva uzavřena teprve tehdy, když kupující cenu potvrzenou prodávajícím odsouhlasí odpovědí na e-mail nebo jejím zaplacením.
 
 2.7. V případě zjevné chyby v ceně (např. překlep, technická chyba) není prodávající povinen zboží za chybnou cenu dodat. Kupujícímu v takovém případě nabídne správnou cenu, případně od smlouvy odstoupí a vrátí mu vše, co zaplatil.
 
@@ -38,18 +38,18 @@ E-mail: %EMAIL%, telefon: %TELEFON%
 
 ## 3. Cena a platební podmínky
 
-3.1. Ceny jsou uvedeny v korunách českých. %DPH_TEXT% Ceny v eurech jsou orientační; závazná je cena uvedená v nabídce (v Kč, nebo po dohodě v eurech).
+3.1. Ceny jsou uvedeny v korunách českých a jsou konečné. %DPH_TEXT% Ceny v eurech jsou přepočteny kurzem prodávajícího; při objednávce v eurech platí cena v eurech uvedená v objednávce.
 
 3.2. Kupní cenu lze uhradit těmito způsoby:
 - bankovním převodem předem na účet %UCET% (IBAN %IBAN%),
-- na dobírku při doručení Českou poštou,
-- v hotovosti nebo platební kartou při osobním převzetí.
+- na dobírku (při doručení Zásilkovnou nebo Českou poštou),
+- v hotovosti při osobním převzetí.
 
-Případný poplatek za dobírku je uveden v nabídce.
+Poplatek za dobírku je uveden v košíku před odesláním objednávky.
 
 3.3. Při platbě převodem je cena splatná do 7 dnů od uzavření smlouvy. Cena je uhrazena okamžikem připsání částky na účet prodávajícího. Neuhradí-li kupující cenu ani v dodatečné lhůtě 7 dnů, může prodávající od smlouvy odstoupit.
 
-3.4. U zakázkové výroby je prodávající oprávněn požadovat před zahájením výroby zálohu. Její výše je vždy uvedena v nabídce. Zbývající část ceny je splatná před odesláním hotového šperku nebo při osobním převzetí.
+3.4. U zakázkové výroby je prodávající oprávněn požadovat před zahájením výroby zálohu. Její výše je vždy uvedena v potvrzení objednávky (nebo v nabídce). Zbývající část ceny je splatná před odesláním hotového šperku nebo při osobním převzetí.
 
 3.5. Doklad o zaplacení (fakturu) vystaví prodávající v elektronické podobě a zašle jej kupujícímu e-mailem.
 
@@ -61,13 +61,14 @@ Případný poplatek za dobírku je uveden v nabídce.
 
 | Způsob dodání | Cena |
 |---|---|
-| Osobní převzetí (místo a čas po předchozí domluvě) | zdarma |
-| Česká pošta – pojištěná zásilka | podle ceníku České pošty, uvedena v nabídce |
-| Zahraničí | po domluvě, uvedena v nabídce |
+| Osobní převzetí v Přepeřích u Turnova (čas po předchozí domluvě) | zdarma |
+| Zásilkovna – doručení na adresu (Česko, Slovensko) | uvedena v košíku |
+| Česká pošta – Balík Do ruky (Česko) | uvedena v košíku |
+| Doprava do zahraničí | sdělí prodávající v potvrzení objednávky |
 
-Prodávající zasílá šperky výhradně jako pojištěné zásilky. Cena dopravy závisí na hmotnosti a hodnotě zásilky a je vždy uvedena v nabídce, tedy před uzavřením smlouvy.
+Cena dopravy je vždy uvedena v košíku před odesláním objednávky, u zahraničních zásilek v potvrzení objednávky – tedy vždy před uzavřením smlouvy. Prodávající zasílá šperky jako pojištěné zásilky.
 
-4.2. Zboží označené jako „ihned k odeslání“ prodávající odešle do 3 pracovních dnů od připsání platby (při platbě na dobírku do 3 pracovních dnů od uzavření smlouvy). Termín zakázkové výroby závisí na náročnosti zakázky a je vždy uveden v nabídce. Není-li dohodnuto jinak, dodá prodávající spotřebiteli zboží nejpozději do 30 dnů od uzavření smlouvy.
+4.2. Zboží označené jako „ihned k odeslání“ prodávající odešle do 3 pracovních dnů od připsání platby (při platbě na dobírku do 3 pracovních dnů od uzavření smlouvy). Termín zakázkové výroby závisí na náročnosti zakázky a je vždy uveden v potvrzení objednávky (nebo v nabídce). Není-li dohodnuto jinak, dodá prodávající spotřebiteli zboží nejpozději do 30 dnů od uzavření smlouvy.
 
 4.3. Kupující je povinen zboží převzít. Pokud je z důvodů na straně kupujícího nutné zboží doručovat opakovaně nebo jiným než dohodnutým způsobem, hradí kupující takto vzniklé náklady. Nepřevezme-li kupující zásilku, může prodávající od smlouvy odstoupit a požadovat úhradu nákladů na dopravu.
 
@@ -85,7 +86,7 @@ Prodávající zasílá šperky výhradně jako pojištěné zásilky. Cena dopr
 - zboží vyrobeného podle jeho požadavků nebo upraveného podle jeho přání – typicky šperku vyrobeného na zakázku podle individuálního zadání (vlastní návrh, výběr konkrétního kamene, použití kamene dodaného kupujícím, rytina, úprava velikosti prstenu na přání),
 - náušnic dodaných v uzavřeném obalu, které spotřebitel z obalu vyňal a které z hygienických důvodů není možné vrátit.
 
-Pokud se na konkrétní zboží některá z výjimek vztahuje, prodávající na to upozorní již v nabídce.
+Pokud se na konkrétní zboží některá z výjimek vztahuje, prodávající na to upozorní již u šperku na webu nebo před potvrzením objednávky.
 
 5.3. Odstoupit lze jakýmkoli jednoznačným prohlášením – tlačítkem [Odstoupit od smlouvy](#odstoupit) na webu, e-mailem na %EMAIL%, dopisem na adresu prodávajícího, nebo pomocí [vzorového formuláře](#dokument-odstoupeni-od-smlouvy). Přijetí odstoupení prodávající bez zbytečného odkladu potvrdí e-mailem.
 
@@ -103,13 +104,13 @@ Práva z vadného plnění (reklamace) upravuje [Reklamační řád](#dokument-r
 
 ## 7. Informace o výrobku a bezpečnosti
 
-7.1. Šperky pro prodávajícího vyrábějí spolupracující zlatníci a prodávající je uvádí na trh pod svým jménem. Výrobcem je proto, není-li u šperku uvedeno jinak, prodávající: %JMENO%, %ADRESA%, %EMAIL%. Každý šperk má svůj kód, který se uvádí v poptávce a v nabídce.
+7.1. Šperky pro prodávajícího vyrábějí spolupracující zlatníci a prodávající je uvádí na trh pod svým jménem. Výrobcem je proto, není-li u šperku uvedeno jinak, prodávající: %JMENO%, %ADRESA%, %EMAIL%. Každý šperk má svůj kód, který je uveden u šperku na webu a v objednávce.
 
-7.2. Šperky jsou vyrobeny ze stříbra o ryzosti Ag 925 nebo ze zlata o ryzosti Au 585. Stříbrné šperky mohou mít povrchovou úpravu – rhodiování nebo zlacení. Materiál konkrétního šperku je uveden u šperku na webu; materiál i povrchovou úpravu prodávající uvede také v nabídce. Šperky z drahých kovů jsou opatřeny puncovní značkou v souladu s puncovním zákonem, pokud to zákon vyžaduje.
+7.2. Šperky jsou vyrobeny ze stříbra o ryzosti Ag 925 nebo ze zlata o ryzosti Au 585. Stříbrné šperky mohou mít povrchovou úpravu – rhodiování nebo zlacení. Materiál konkrétního šperku je uveden u šperku na webu; materiál i povrchovou úpravu prodávající uvede také v potvrzení objednávky. Šperky z drahých kovů jsou opatřeny puncovní značkou v souladu s puncovním zákonem, pokud to zákon vyžaduje.
 
 7.3. Bezpečnostní upozornění: šperky obsahují drobné části – uchovávejte je mimo dosah malých dětí (nebezpečí spolknutí nebo vdechnutí). Při podráždění pokožky šperk odložte.
 
-7.4. Péče o šperky: chraňte je před nárazy, pádem a tlakem, před chemikáliemi (čisticí prostředky, chlor v bazénu, parfémy, kosmetika) a před prudkými změnami teploty. Před sportem, prací a úklidem šperky odložte. Vltavín je měkčí než granát a snáze se poškrábe – ukládejte šperky odděleně. Stříbro přirozeně tmavne; čistěte jej jemným hadříkem na stříbro. Povrchová úprava (rhodiování, zlacení) se nošením postupně opotřebovává a zlatník ji může obnovit.
+7.4. Péče o šperky: chraňte je před nárazy, pádem a tlakem, před chemikáliemi (čisticí prostředky, chlor v bazénu, parfémy, kosmetika) a před prudkými změnami teploty. Před sportem, prací a úklidem šperky odložte. Vltavín je měkčí než český granát a snáze se poškrábe – ukládejte šperky odděleně. Stříbro přirozeně tmavne; čistěte jej jemným hadříkem na stříbro. Povrchová úprava (rhodiování, zlacení) se nošením postupně opotřebovává a zlatník ji může obnovit.
 
 ## 8. Vyřizování stížností a mimosoudní řešení sporů
 

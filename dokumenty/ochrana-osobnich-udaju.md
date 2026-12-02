@@ -1,6 +1,6 @@
 # Zásady zpracování osobních údajů
 
-Platné od 13. 10. 2026
+Platné od 2. 12. 2026
 
 Vaše osobní údaje zpracováváme v souladu s nařízením Evropského parlamentu a Rady (EU) 2016/679 (GDPR) a zákonem č. 110/2019 Sb., o zpracování osobních údajů. Níže vysvětlujeme, jaké údaje sbíráme, proč, jak dlouho je uchováváme, komu je předáváme a jaká máte práva.
 
@@ -33,10 +33,10 @@ Vaše údaje neprodáváme. Předáváme je pouze příjemcům, kteří nám pom
 - Google Ireland Limited – poskytovatel e-mailové schránky a služby Google Analytics pro měření návštěvnosti (ta se spouští pouze s vaším souhlasem),
 - Cloudflare, Inc. – síť, ze které se načítá technická knihovna webu (vidí pouze IP adresu a údaje o prohlížeči),
 - Intuition Machines, Inc. (služba hCaptcha) – ověření „nejsem robot“ při odeslání formuláře (zpracovává IP adresu a technické údaje o zařízení),
-- Česká pošta, s.p. – doručení zásilky (jméno, adresa, telefon, e-mail),
+- Packeta Group s.r.o. (Zásilkovna) a Česká pošta, s.p. – doručení zásilky (jméno, adresa, telefon, e-mail),
 - orgány veřejné moci, pokud to vyžaduje zákon.
 
-Někteří z těchto poskytovatelů (zejména GitHub, Google, Web3Forms, Cloudflare a hCaptcha) mohou údaje zpracovávat i mimo Evropskou unii, především v USA. Předání probíhá na základě rozhodnutí Evropské komise o odpovídající ochraně (EU–US Data Privacy Framework) nebo standardních smluvních doložek schválených Komisí.
+Někteří z těchto poskytovatelů (zejména Cloudflare, Google, Web3Forms a hCaptcha) mohou údaje zpracovávat i mimo Evropskou unii, především v USA. Předání probíhá na základě rozhodnutí Evropské komise o odpovídající ochraně (EU–US Data Privacy Framework) nebo standardních smluvních doložek schválených Komisí.
 
 ## 4. Vaše práva
 
