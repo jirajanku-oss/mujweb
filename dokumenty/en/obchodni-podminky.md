@@ -1,6 +1,6 @@
 # General Terms and Conditions
 
-Valid and effective from December 2, 2026
+Valid and effective from December 9, 2026
 
 ## 1. Introductory provisions
 
