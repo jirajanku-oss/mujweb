@@ -76,7 +76,7 @@ Cena dopravy je vždy uvedena v košíku před odesláním objednávky, u zahran
 
 4.5. Nebezpečí škody na zboží přechází na spotřebitele převzetím zásilky.
 
-4.6. Prodávající dodává šperky v krabičce a s certifikátem.
+4.6. Prodávající dodává šperky v dárkové krabičce s certifikátem pravosti kamenů (českých granátů, vltavínů, případně obou). Prodávající odpovídá za pravost kamenů i šperku.
 
 ## 5. Odstoupení od smlouvy
 
