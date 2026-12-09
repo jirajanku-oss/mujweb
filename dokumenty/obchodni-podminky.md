@@ -26,11 +26,11 @@ E-mail: %EMAIL%, telefon: %TELEFON%
 
 2.3. Údaj o dostupnosti („ihned k odeslání“ / „na zakázku“) vychází z evidence prodávajícího. Prodávající ji pravidelně aktualizuje, nelze však vyloučit, že bude kus mezitím prodán jinému zákazníkovi.
 
-2.4. Kupující objednává zboží prostřednictvím košíku na webu. V objednávce zvolí zboží (u prstenů velikost), zemi doručení, způsob dopravy a platby a vyplní své kontaktní a doručovací údaje. Před odesláním může všechny údaje zkontrolovat a opravit; objednávku odešle tlačítkem „Objednat s povinností platby“. Zboží lze objednat nebo poptat také e-mailem či telefonicky.
+2.4. Kupující objednává zboží prostřednictvím košíku na webu. V objednávce zvolí zboží (u prstenů velikost), zemi doručení, způsob dopravy a platby a vyplní své kontaktní a doručovací údaje. Před odesláním může všechny údaje zkontrolovat a opravit; objednávku odešle tlačítkem „Objednat s povinností platby“. Obsahuje-li košík šperk s cenou „na dotaz“, odesílá kupující místo objednávky nezávaznou poptávku tlačítkem „Odeslat nezávaznou poptávku“. Zboží lze objednat nebo poptat také e-mailem či telefonicky.
 
 2.5. Odeslaná objednávka je návrhem na uzavření kupní smlouvy. Prodávající kupujícímu bez zbytečného odkladu potvrdí objednávku e-mailem. Potvrzení obsahuje shrnutí objednávky, celkovou cenu včetně dopravy, platební údaje a termín odeslání, u zboží „na zakázku“ také termín výroby a případnou výši zálohy. Nemůže-li prodávající objednávku potvrdit (např. proto, že kus byl mezitím prodán), kupujícího o tom bez zbytečného odkladu informuje.
 
-2.6. Kupní smlouva je uzavřena okamžikem, kdy prodávající objednávku potvrdí e-mailem. U doručení do zahraničí, kde cenu dopravy sdělí prodávající až v potvrzení, a u poptávky zaslané e-mailem nebo telefonicky je smlouva uzavřena teprve tehdy, když kupující cenu potvrzenou prodávajícím odsouhlasí odpovědí na e-mail nebo jejím zaplacením.
+2.6. Kupní smlouva je uzavřena okamžikem, kdy prodávající objednávku potvrdí e-mailem. U doručení do zahraničí, kde cenu dopravy sdělí prodávající až v potvrzení, u poptávky šperku s cenou „na dotaz“ a u poptávky zaslané e-mailem nebo telefonicky je smlouva uzavřena teprve tehdy, když kupující cenu potvrzenou prodávajícím odsouhlasí odpovědí na e-mail nebo jejím zaplacením.
 
 2.7. V případě zjevné chyby v ceně (např. překlep, technická chyba) není prodávající povinen zboží za chybnou cenu dodat. Kupujícímu v takovém případě nabídne správnou cenu, případně od smlouvy odstoupí a vrátí mu vše, co zaplatil.
 
