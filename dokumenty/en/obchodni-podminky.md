@@ -76,7 +76,7 @@ The shipping price is always shown in the cart before the order is sent, or for 
 
 4.5. The risk of damage to the goods passes to a consumer upon receipt of the shipment.
 
-4.6. The Seller supplies jewelry in a box together with a certificate.
+4.6. The Seller supplies jewelry in a gift box with a certificate of authenticity for its stones (Czech garnets, moldavites or both). The Seller is responsible for the authenticity of the stones and the jewelry.
 
 ## 5. Withdrawal from the contract
 
