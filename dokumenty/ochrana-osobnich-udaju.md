@@ -33,7 +33,7 @@ Vaše údaje neprodáváme. Předáváme je pouze příjemcům, kteří nám pom
 - Google Ireland Limited – poskytovatel e-mailové schránky a služby Google Analytics pro měření návštěvnosti (ta se spouští pouze s vaším souhlasem),
 - Cloudflare, Inc. – síť, ze které se načítá technická knihovna webu (vidí pouze IP adresu a údaje o prohlížeči),
 - Intuition Machines, Inc. (služba hCaptcha) – ověření „nejsem robot“ při odeslání formuláře (zpracovává IP adresu a technické údaje o zařízení),
-- Packeta Group s.r.o. (Zásilkovna) a Česká pošta, s.p. – doručení zásilky (jméno, adresa, telefon, e-mail),
+- Česká pošta, s.p. – doručení zásilky (jméno, adresa, telefon, e-mail),
 - orgány veřejné moci, pokud to vyžaduje zákon.
 
 Někteří z těchto poskytovatelů (zejména Cloudflare, Google, Web3Forms a hCaptcha) mohou údaje zpracovávat i mimo Evropskou unii, především v USA. Předání probíhá na základě rozhodnutí Evropské komise o odpovídající ochraně (EU–US Data Privacy Framework) nebo standardních smluvních doložek schválených Komisí.

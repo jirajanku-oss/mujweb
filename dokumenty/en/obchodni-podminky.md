@@ -42,7 +42,7 @@ Email: %EMAIL%, phone: %TELEFON%
 
 3.2. The purchase price may be paid as follows:
 - by bank transfer in advance to account %UCET% (IBAN %IBAN%),
-- cash on delivery (when delivered by Packeta or Czech Post),
+- cash on delivery (for Czech Post deliveries within the Czech Republic),
 - in cash upon personal collection.
 
 The cash-on-delivery fee is shown in the cart before the order is sent.
@@ -62,11 +62,12 @@ The cash-on-delivery fee is shown in the cart before the order is sent.
 | Delivery method | Price |
 |---|---|
 | Personal collection in Přepeře near Turnov (time by prior arrangement) | free of charge |
-| Packeta – home delivery (Czech Republic, Slovakia) | shown in the cart |
+| Czech Post – Balíkovna pickup point or parcel box (Czech Republic) | shown in the cart |
 | Czech Post – parcel to hand (Czech Republic) | shown in the cart |
-| Delivery abroad | stated by the Seller in the order confirmation |
+| Czech Post – insured international parcel (Slovakia, Poland, Germany, Austria) | shown in the cart |
+| Delivery to other countries | stated by the Seller in the order confirmation |
 
-The shipping price is always shown in the cart before the order is sent, or for shipments abroad in the order confirmation – i.e. always before the contract is concluded. The Seller ships jewelry as insured parcels.
+The shipping price is always shown in the cart before the order is sent, or for shipments to other countries in the order confirmation – i.e. always before the contract is concluded. The Seller ships jewelry as insured parcels.
 
 4.2. The Seller dispatches goods marked as “ready to ship” within 3 working days of receiving the payment (for cash on delivery, within 3 working days of the conclusion of the contract). The production time for custom-made jewelry depends on the complexity of the order and is always stated in the order confirmation (or in the offer). Unless agreed otherwise, the Seller delivers the goods to a consumer no later than 30 days after the conclusion of the contract.
 

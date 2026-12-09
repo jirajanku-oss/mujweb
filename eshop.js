@@ -16,6 +16,7 @@
    Sloupec „popis“ v tabulce (překlady: popis_en, popis_de, popis_sk, popis_pl).
 
    DOPRAVA A PLATBA – ceny a možnosti si upravte níže v DOPRAVA a PLATBA.
+   Balíkovna: výběr výdejního místa přes mapu České pošty (b2c.cpost.cz), bez API klíče.
    ===================================================================== */
 (function () {
   'use strict';
@@ -38,13 +39,13 @@
       }
     },
     {
-      id: 'zasilkovna', czk: 89, eur: 4, adresa: true, zeme: ['CZ', 'SK'],
+      id: 'balikovna', czk: 89, eur: 4, adresa: false, vydejniMisto: true, zeme: ['CZ'],
       text: {
-        cs: ['Zásilkovna – doručení na adresu', 'Česko a Slovensko'],
-        en: ['Packeta – home delivery', 'Czech Republic and Slovakia'],
-        de: ['Packeta – Lieferung nach Hause', 'Tschechien und Slowakei'],
-        sk: ['Packeta – doručenie na adresu', 'Česko a Slovensko'],
-        pl: ['Packeta – dostawa pod adres', 'Czechy i Słowacja']
+        cs: ['Česká pošta – Balíkovna', 'Výdejní místo nebo box podle vašeho výběru'],
+        en: ['Czech Post – Balíkovna pickup point', 'Pickup point or parcel box of your choice'],
+        de: ['Tschechische Post – Balíkovna', 'Abholstelle oder Paketbox nach Wahl'],
+        sk: ['Česká pošta – Balíkovna', 'Výdajné miesto alebo box podľa vášho výberu'],
+        pl: ['Poczta Czeska – Balíkovna', 'Punkt odbioru lub paczkomat do wyboru']
       }
     },
     {
@@ -58,7 +59,17 @@
       }
     },
     {
-      id: 'zahranici', czk: null, eur: null, adresa: true, zeme: ['SK', 'PL', 'DE', 'AT', 'JINA'],
+      id: 'eu', czk: 390, eur: 16, adresa: true, zeme: ['SK', 'PL', 'DE', 'AT'],
+      text: {
+        cs: ['Česká pošta – pojištěný balík do zahraničí', 'Doručení na adresu, se sledováním'],
+        en: ['Czech Post – insured international parcel', 'Home delivery with tracking'],
+        de: ['Tschechische Post – versichertes Auslandspaket', 'Lieferung nach Hause, mit Sendungsverfolgung'],
+        sk: ['Česká pošta – poistený balík do zahraničia', 'Doručenie na adresu, so sledovaním'],
+        pl: ['Poczta Czeska – ubezpieczona paczka zagraniczna', 'Dostawa pod adres, ze śledzeniem']
+      }
+    },
+    {
+      id: 'zahranici', czk: null, eur: null, adresa: true, zeme: ['JINA'],
       text: {
         cs: ['Doprava do zahraničí', 'Cenu dopravy potvrdíme e-mailem'],
         en: ['International shipping', 'We will confirm the shipping price by e-mail'],
@@ -82,7 +93,7 @@
       }
     },
     {
-      id: 'dobirka', czk: 39, eur: 2, nelze: ['osobne', 'zahranici'],
+      id: 'dobirka', czk: 39, eur: 2, nelze: ['osobne', 'eu', 'zahranici'],
       text: {
         cs: ['Dobírka', 'Platba při převzetí zásilky'],
         en: ['Cash on delivery', 'Pay when the parcel arrives'],
@@ -140,6 +151,7 @@
       puvodV: 'Vltavín pochází z jihočeské pánve.', puvodG: 'České granáty pocházejí z Podsedic.', rucne: 'Kámen jsme ručně vybrousili v naší rodinné brusírně, šperk zhotovil zlatník. Dostanete ho v dárkové krabičce s certifikátem pravosti.',
       info: 'Informace o produktu', popisBrzy: 'Podrobný popis brzy doplníme. Rádi vám cokoli upřesníme e-mailem nebo po telefonu.',
       material: 'Materiál', rozmer: 'Rozměr motivu (výška × šířka)', vaha: 'Váha', vyrobce: 'Výrobce',
+      misto: 'Výdejní místo', vybratMisto: 'Vybrat výdejní místo', zmenitMisto: 'Změnit výdejní místo', chybaMisto: 'Vyberte prosím výdejní místo Balíkovny.',
       predchozi: 'Předchozí fotka', dalsi: 'Další fotka', foto: 'Fotka {a} z {b}'
     },
     en: {
@@ -168,6 +180,7 @@
       puvodV: 'The moldavite comes from the South Bohemian basin.', puvodG: 'The Czech garnets come from Podsedice.', rucne: 'We hand-cut the stone in our family workshop and a goldsmith made the piece. It comes in a gift box with a certificate of authenticity.',
       info: 'Product information', popisBrzy: 'A detailed description is coming soon. We are happy to tell you more by e-mail or phone.',
       material: 'Material', rozmer: 'Motif size (H × W)', vaha: 'Weight', vyrobce: 'Maker',
+      misto: 'Pickup point', vybratMisto: 'Choose a pickup point', zmenitMisto: 'Change pickup point', chybaMisto: 'Please choose a Balíkovna pickup point.',
       predchozi: 'Previous photo', dalsi: 'Next photo', foto: 'Photo {a} of {b}'
     },
     de: {
@@ -196,6 +209,7 @@
       puvodV: 'Der Moldavit stammt aus dem südböhmischen Becken.', puvodG: 'Die böhmischen Granate stammen aus Podsedice.', rucne: 'Den Stein haben wir in unserer Familienschleiferei von Hand geschliffen, das Schmuckstück fertigte ein Goldschmied. Sie erhalten es im Geschenketui mit Echtheitszertifikat.',
       info: 'Produktinformationen', popisBrzy: 'Eine ausführliche Beschreibung folgt in Kürze. Gerne informieren wir Sie per E-Mail oder Telefon.',
       material: 'Material', rozmer: 'Motivgröße (H × B)', vaha: 'Gewicht', vyrobce: 'Hersteller',
+      misto: 'Abholstelle', vybratMisto: 'Abholstelle wählen', zmenitMisto: 'Abholstelle ändern', chybaMisto: 'Bitte wählen Sie eine Balíkovna-Abholstelle.',
       predchozi: 'Vorheriges Foto', dalsi: 'Nächstes Foto', foto: 'Foto {a} von {b}'
     },
     sk: {
@@ -224,6 +238,7 @@
       puvodV: 'Vltavín pochádza z juhočeskej panvy.', puvodG: 'České granáty pochádzajú z Podsedíc.', rucne: 'Kameň sme ručne vybrúsili v našej rodinnej brusiarni, šperk zhotovil zlatník. Dostanete ho v darčekovej krabičke s certifikátom pravosti.',
       info: 'Informácie o produkte', popisBrzy: 'Podrobný popis čoskoro doplníme. Radi vám všetko upresníme e-mailom alebo telefonicky.',
       material: 'Materiál', rozmer: 'Rozmer motívu (výška × šírka)', vaha: 'Hmotnosť', vyrobce: 'Výrobca',
+      misto: 'Výdajné miesto', vybratMisto: 'Vybrať výdajné miesto', zmenitMisto: 'Zmeniť výdajné miesto', chybaMisto: 'Vyberte prosím výdajné miesto Balíkovne.',
       predchozi: 'Predchádzajúca fotka', dalsi: 'Ďalšia fotka', foto: 'Fotka {a} z {b}'
     },
     pl: {
@@ -252,6 +267,7 @@
       puvodV: 'Mołdawit pochodzi z basenu południowoczeskiego.', puvodG: 'Czeskie granaty pochodzą z Podsedic.', rucne: 'Kamień oszlifowaliśmy ręcznie w naszej rodzinnej szlifierni, a biżuterię wykonał złotnik. Otrzymasz ją w ozdobnym pudełku z certyfikatem autentyczności.',
       info: 'Informacje o produkcie', popisBrzy: 'Szczegółowy opis wkrótce. Chętnie odpowiemy na pytania e-mailem lub telefonicznie.',
       material: 'Materiał', rozmer: 'Rozmiar motywu (wys. × szer.)', vaha: 'Waga', vyrobce: 'Producent',
+      misto: 'Punkt odbioru', vybratMisto: 'Wybierz punkt odbioru', zmenitMisto: 'Zmień punkt odbioru', chybaMisto: 'Wybierz punkt odbioru Balíkovna.',
       predchozi: 'Poprzednie zdjęcie', dalsi: 'Następne zdjęcie', foto: 'Zdjęcie {a} z {b}'
     }
   };
@@ -875,6 +891,13 @@
               <span class="price">${H(v.czk ? '+ ' + mena(v.czk, v.eur) : tr('zdarma'))}</span></label>`).join('')}
         </div>
 
+        ${d && d.vydejniMisto ? `
+        <h3>${H(tr('misto'))}</h3>
+        <div class="pickup-box">
+          ${f.misto ? `<p class="pickup-chosen"><strong>${H(f.misto.name)}</strong><br>${H(f.misto.address)}</p>` : ''}
+          <button type="button" class="btn btn-secondary" id="obj-misto">${H(tr(f.misto ? 'zmenitMisto' : 'vybratMisto'))}</button>
+        </div>` : ''}
+
         ${d && d.adresa ? `
         <h3>${H(tr('adresa'))}</h3>
         ${pole('ulice', tr('ulice'), 'text', 'autocomplete="street-address"')}
@@ -923,12 +946,44 @@
     foot.querySelector('#obj-odeslat').addEventListener('click', odeslat);
     foot.querySelector('.cart-back').addEventListener('click', () => { ulozPole(); krok = 1; vykresli(); });
 
+    const tlMisto = body.querySelector('#obj-misto');
+    if (tlMisto) tlMisto.addEventListener('click', () => { ulozPole(); otevriVyberMista(); });
+
     const cap = body.querySelector('#captcha-objednavka');
     if (typeof vykresliCaptchu === 'function') {
       vykresliCaptchu(cap, () => { body.querySelector('#obj-chyba').textContent = ''; })
         .catch(() => { if (typeof zobrazChybuCaptchy === 'function') zobrazChybuCaptchy(body.querySelector('#obj-chyba'), true); });
     }
   }
+
+  // ---------- VÝBĚR VÝDEJNÍHO MÍSTA (Balíkovna, iframe České pošty) ----------
+  let pickerOkno = null;
+  function otevriVyberMista() {
+    if (!pickerOkno) {
+      pickerOkno = document.createElement('div');
+      pickerOkno.className = 'pickup-overlay';
+      pickerOkno.innerHTML = `
+        <div class="pickup-dialog" role="dialog" aria-modal="true" aria-label="">
+          <button type="button" class="doc-close pickup-close" aria-label="">×</button>
+          <iframe title="" allow="geolocation" src="https://b2c.cpost.cz/locations/?type=BALIKOVNY"></iframe>
+        </div>`;
+      document.body.appendChild(pickerOkno);
+      pickerOkno.addEventListener('click', e => { if (e.target === pickerOkno) zavriVyberMista(); });
+      pickerOkno.querySelector('.pickup-close').addEventListener('click', zavriVyberMista);
+      window.addEventListener('message', e => {
+        if (e.origin !== 'https://b2c.cpost.cz' || !e.data || e.data.message !== 'pickerResult' || !e.data.point) return;
+        const b = e.data.point;
+        formData.misto = { id: b.id, name: String(b.name || ''), zip: String(b.zip || ''), address: String(b.address || '') };
+        zavriVyberMista();
+        if (krok === 2) { const poz = body.scrollTop; vykresliFormular(); body.scrollTop = poz; }
+      });
+    }
+    pickerOkno.querySelector('.pickup-dialog').setAttribute('aria-label', tr('vybratMisto'));
+    pickerOkno.querySelector('iframe').title = tr('vybratMisto');
+    pickerOkno.querySelector('.pickup-close').setAttribute('aria-label', tr('zavrit'));
+    pickerOkno.hidden = false;
+  }
+  function zavriVyberMista() { if (pickerOkno) pickerOkno.hidden = true; }
 
   // ---------- ODESLÁNÍ OBJEDNÁVKY ----------
   function cisloObjednavky() {
@@ -956,6 +1011,13 @@
       spatne.focus();
       return;
     }
+    const dVal = DOPRAVA.find(x => x.id === formData.doprava);
+    if (dVal && dVal.vydejniMisto && !formData.misto) {
+      chyba.textContent = tr('chybaMisto');
+      const tl = body.querySelector('#obj-misto');
+      if (tl) tl.focus();
+      return;
+    }
     if (!form.souhlas.checked) {
       chyba.textContent = tr('chybaSouhlas');
       form.souhlas.focus();
@@ -979,7 +1041,9 @@
         : `${kc(u.czk)}/ks = ${kc(u.czk * r.q)}${u.eur !== null && u.eur !== undefined ? ` (${u.eur * r.q} €)` : ''}`;
       return `${r.q}× ${u.nazevCs}${u.p ? ' (' + u.p.kategorie + ')' : ''} – kód ${u.kod || ('není, fotka ' + ((u.p && u.p.obrazek) || '?'))}${r.vel !== null && r.vel !== undefined ? ` – velikost ${r.vel}` : ''} – ${cena} – ${dd.cs}`;
     }).join('\n');
-    const adresa = c.d.adresa ? `${f.ulice}, ${f.psc} ${f.mesto}` : '— (osobní převzetí)';
+    const adresa = c.d.vydejniMisto && f.misto
+      ? `BALÍKOVNA ${f.misto.name}, PSČ ${f.misto.zip} (ID ${f.misto.id}) – ${f.misto.address}`
+      : c.d.adresa ? `${f.ulice}, ${f.psc} ${f.mesto}` : '— (osobní převzetí)';
     const polozkyNaDotaz = kosik.some(r => { const u = udaje(r); return u.czk === null || u.czk === undefined; });
     const celkemCs = `${kc(c.czkCelkem)} (${c.eurCelkem} €)${c.dleDohody ? ' + doprava dle dohody' : ''}${polozkyNaDotaz ? ' + ŠPERKY NA DOTAZ – cenu doplň v potvrzení' : ''}`;
 

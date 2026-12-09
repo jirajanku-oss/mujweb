@@ -42,7 +42,7 @@ E-mail: %EMAIL%, telefon: %TELEFON%
 
 3.2. Kupní cenu lze uhradit těmito způsoby:
 - bankovním převodem předem na účet %UCET% (IBAN %IBAN%),
-- na dobírku (při doručení Zásilkovnou nebo Českou poštou),
+- na dobírku (při doručení Českou poštou v rámci Česka),
 - v hotovosti při osobním převzetí.
 
 Poplatek za dobírku je uveden v košíku před odesláním objednávky.
@@ -62,11 +62,12 @@ Poplatek za dobírku je uveden v košíku před odesláním objednávky.
 | Způsob dodání | Cena |
 |---|---|
 | Osobní převzetí v Přepeřích u Turnova (čas po předchozí domluvě) | zdarma |
-| Zásilkovna – doručení na adresu (Česko, Slovensko) | uvedena v košíku |
+| Česká pošta – Balíkovna, výdejní místo nebo box (Česko) | uvedena v košíku |
 | Česká pošta – Balík Do ruky (Česko) | uvedena v košíku |
-| Doprava do zahraničí | sdělí prodávající v potvrzení objednávky |
+| Česká pošta – pojištěný balík do zahraničí (Slovensko, Polsko, Německo, Rakousko) | uvedena v košíku |
+| Doprava do ostatních zemí | sdělí prodávající v potvrzení objednávky |
 
-Cena dopravy je vždy uvedena v košíku před odesláním objednávky, u zahraničních zásilek v potvrzení objednávky – tedy vždy před uzavřením smlouvy. Prodávající zasílá šperky jako pojištěné zásilky.
+Cena dopravy je vždy uvedena v košíku před odesláním objednávky, u zásilek do ostatních zemí v potvrzení objednávky – tedy vždy před uzavřením smlouvy. Prodávající zasílá šperky jako pojištěné zásilky.
 
 4.2. Zboží označené jako „ihned k odeslání“ prodávající odešle do 3 pracovních dnů od připsání platby (při platbě na dobírku do 3 pracovních dnů od uzavření smlouvy). Termín zakázkové výroby závisí na náročnosti zakázky a je vždy uveden v potvrzení objednávky (nebo v nabídce). Není-li dohodnuto jinak, dodá prodávající spotřebiteli zboží nejpozději do 30 dnů od uzavření smlouvy.
 
