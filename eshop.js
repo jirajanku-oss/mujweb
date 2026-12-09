@@ -152,6 +152,7 @@
       info: 'Informace o produktu', popisBrzy: 'Podrobný popis brzy doplníme. Rádi vám cokoli upřesníme e-mailem nebo po telefonu.',
       material: 'Materiál', rozmer: 'Rozměr motivu (výška × šířka)', vaha: 'Váha', vyrobce: 'Výrobce',
       misto: 'Výdejní místo', vybratMisto: 'Vybrat výdejní místo', zmenitMisto: 'Změnit výdejní místo', chybaMisto: 'Vyberte prosím výdejní místo Balíkovny.',
+      qrNadpis: 'Zaplaťte hned QR kódem', qrInfo: 'Naskenujte kód v aplikaci své banky. Kdybychom šperk nemohli dodat, peníze vám obratem vrátíme.', ucetL: 'Účet', castkaL: 'Částka', vsL: 'Variabilní symbol',
       predchozi: 'Předchozí fotka', dalsi: 'Další fotka', foto: 'Fotka {a} z {b}'
     },
     en: {
@@ -181,6 +182,7 @@
       info: 'Product information', popisBrzy: 'A detailed description is coming soon. We are happy to tell you more by e-mail or phone.',
       material: 'Material', rozmer: 'Motif size (H × W)', vaha: 'Weight', vyrobce: 'Maker',
       misto: 'Pickup point', vybratMisto: 'Choose a pickup point', zmenitMisto: 'Change pickup point', chybaMisto: 'Please choose a Balíkovna pickup point.',
+      qrNadpis: 'Pay now with a QR code', qrInfo: 'Scan the code in your banking app (SEPA transfer). If we could not deliver the piece, we will refund you right away.', ucetL: 'Account (IBAN)', castkaL: 'Amount', vsL: 'Payment reference',
       predchozi: 'Previous photo', dalsi: 'Next photo', foto: 'Photo {a} of {b}'
     },
     de: {
@@ -210,6 +212,7 @@
       info: 'Produktinformationen', popisBrzy: 'Eine ausführliche Beschreibung folgt in Kürze. Gerne informieren wir Sie per E-Mail oder Telefon.',
       material: 'Material', rozmer: 'Motivgröße (H × B)', vaha: 'Gewicht', vyrobce: 'Hersteller',
       misto: 'Abholstelle', vybratMisto: 'Abholstelle wählen', zmenitMisto: 'Abholstelle ändern', chybaMisto: 'Bitte wählen Sie eine Balíkovna-Abholstelle.',
+      qrNadpis: 'Jetzt per QR-Code bezahlen', qrInfo: 'Scannen Sie den Code in Ihrer Banking-App (SEPA-Überweisung). Sollten wir das Schmuckstück nicht liefern können, erstatten wir den Betrag sofort.', ucetL: 'Konto (IBAN)', castkaL: 'Betrag', vsL: 'Verwendungszweck',
       predchozi: 'Vorheriges Foto', dalsi: 'Nächstes Foto', foto: 'Foto {a} von {b}'
     },
     sk: {
@@ -239,6 +242,7 @@
       info: 'Informácie o produkte', popisBrzy: 'Podrobný popis čoskoro doplníme. Radi vám všetko upresníme e-mailom alebo telefonicky.',
       material: 'Materiál', rozmer: 'Rozmer motívu (výška × šírka)', vaha: 'Hmotnosť', vyrobce: 'Výrobca',
       misto: 'Výdajné miesto', vybratMisto: 'Vybrať výdajné miesto', zmenitMisto: 'Zmeniť výdajné miesto', chybaMisto: 'Vyberte prosím výdajné miesto Balíkovne.',
+      qrNadpis: 'Zaplaťte hneď QR kódom', qrInfo: 'Naskenujte kód v aplikácii svojej banky (SEPA platba). Ak by sme šperk nemohli dodať, peniaze vám obratom vrátime.', ucetL: 'Účet (IBAN)', castkaL: 'Suma', vsL: 'Variabilný symbol',
       predchozi: 'Predchádzajúca fotka', dalsi: 'Ďalšia fotka', foto: 'Fotka {a} z {b}'
     },
     pl: {
@@ -268,6 +272,7 @@
       info: 'Informacje o produkcie', popisBrzy: 'Szczegółowy opis wkrótce. Chętnie odpowiemy na pytania e-mailem lub telefonicznie.',
       material: 'Materiał', rozmer: 'Rozmiar motywu (wys. × szer.)', vaha: 'Waga', vyrobce: 'Producent',
       misto: 'Punkt odbioru', vybratMisto: 'Wybierz punkt odbioru', zmenitMisto: 'Zmień punkt odbioru', chybaMisto: 'Wybierz punkt odbioru Balíkovna.',
+      qrNadpis: 'Zapłać teraz kodem QR', qrInfo: 'Zeskanuj kod w aplikacji banku (przelew SEPA). Jeśli nie moglibyśmy dostarczyć biżuterii, natychmiast zwrócimy pieniądze.', ucetL: 'Konto (IBAN)', castkaL: 'Kwota', vsL: 'Tytuł przelewu',
       predchozi: 'Poprzednie zdjęcie', dalsi: 'Następne zdjęcie', foto: 'Zdjęcie {a} z {b}'
     }
   };
@@ -996,6 +1001,9 @@
     return `JS${String(d.getFullYear()).slice(2)}${p2(d.getMonth() + 1)}${p2(d.getDate())}-${Math.floor(1000 + Math.random() * 9000)}`;
   }
 
+  // variabilní symbol = číslice z čísla objednávky (JS261209-1234 → 2612091234)
+  const vsZCisla = c => String(c).replace(/\D/g, '').slice(-10);
+
   async function odeslat() {
     const form = body.querySelector('form');
     const chyba = body.querySelector('#obj-chyba');
@@ -1065,6 +1073,7 @@
           from_name: 'Web – objednávka',
           replyto: f.email,
           'Číslo objednávky': cislo,
+          'Variabilní symbol': vsZCisla(cislo),
           'Zákazník': f.jmeno,
           'E-mail': f.email,
           'Telefon': f.tel,
@@ -1085,7 +1094,8 @@
       const v = await odp.json();
       if (!v.success) throw new Error(v.message || 'Odeslání se nezdařilo');
 
-      dokoncena = { cislo, email: f.email, zakazka, poptavka: jePoptavka(), radky: kosik.map(r => ({ ...r })), souhrn: souhrnHTML() };
+      dokoncena = { cislo, email: f.email, zakazka, poptavka: jePoptavka(), radky: kosik.map(r => ({ ...r })), souhrn: souhrnHTML(),
+        qr: (f.platba === 'prevod' && !jePoptavka() && !zakazka && !c.dleDohody) ? { vs: vsZCisla(cislo), czk: c.czkCelkem, eur: c.eurCelkem, vEur: vEurech() } : null };
       if (!jePoptavka() && typeof gtag === 'function') gtag('event', 'purchase', { transaction_id: cislo, value: c.czkCelkem, currency: 'CZK' });
       kosik = [];
       uloz();
@@ -1114,6 +1124,7 @@
         <p>${H(tr('cisloObj'))}: <span class="order-no">${H(o.cislo)}</span></p>
         <p>${H(tr(o.poptavka ? 'hotovoPoptavka' : 'hotovo', { email: o.email }))}</p>
         ${o.zakazka ? `<p>${H(tr('hotovoZakazka'))}</p>` : ''}
+        ${o.qr ? qrBlokHTML(o.qr) : ''}
         <div class="order-summary">
           ${o.radky.map((r, i) => radekHTML(r, i, false)).join('')}
           <div style="margin-top:0.8rem">${o.souhrn}</div>
@@ -1121,6 +1132,58 @@
       </div>`;
     foot.innerHTML = `<button type="button" class="btn btn-secondary">${H(tr('zpetNakup'))}</button>`;
     foot.querySelector('button').addEventListener('click', zavriKosik);
+    if (o.qr) vykresliQr(o.qr);
+  }
+
+  // ---------- QR PLATBA (bez poplatků) ----------
+  // CZK: česká QR platba (SPD), EUR: evropský QR kód pro SEPA převod (EPC).
+  function qrText(q) {
+    const P = typeof PROVOZOVATEL !== 'undefined' ? PROVOZOVATEL : {};
+    const iban = String(P.iban || '').replace(/\s/g, '');
+    const prijemce = 'Jiri Janku';
+    if (q.vEur) {
+      return ['BCD', '002', '1', 'SCT', '', prijemce, iban, 'EUR' + Number(q.eur).toFixed(2), '', '', 'VS ' + q.vs].join('\n');
+    }
+    return `SPD*1.0*ACC:${iban}*AM:${Number(q.czk).toFixed(2)}*CC:CZK*X-VS:${q.vs}*RN:${prijemce.toUpperCase()}*MSG:OBJEDNAVKA ${q.vs}`;
+  }
+  function qrBlokHTML(q) {
+    const P = typeof PROVOZOVATEL !== 'undefined' ? PROVOZOVATEL : {};
+    const ucet = q.vEur ? P.iban : P.ucet;
+    const castka = q.vEur ? `${Number(q.eur).toFixed(2).replace('.', ',')} €` : kc(q.czk);
+    return `
+        <div class="qr-pay">
+          <h4>${H(tr('qrNadpis'))}</h4>
+          <div class="qr-pay-in">
+            <div class="qr-code" aria-hidden="true"></div>
+            <dl>
+              <dt>${H(tr('ucetL'))}</dt><dd>${H(ucet || '')}</dd>
+              <dt>${H(tr('castkaL'))}</dt><dd>${H(castka)}</dd>
+              <dt>${H(tr('vsL'))}</dt><dd>${H(q.vs)}</dd>
+            </dl>
+          </div>
+          <p class="cart-note">${H(tr('qrInfo'))}</p>
+        </div>`;
+  }
+  let qrKnihovna = null;
+  function nactiQrKnihovnu() {
+    if (window.qrcode) return Promise.resolve();
+    if (!qrKnihovna) qrKnihovna = new Promise((ok, chyba) => {
+      const sc = document.createElement('script');
+      sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js';
+      sc.onload = ok; sc.onerror = chyba;
+      document.head.appendChild(sc);
+    });
+    return qrKnihovna;
+  }
+  function vykresliQr(q) {
+    const el = body.querySelector('.qr-code');
+    if (!el) return;
+    nactiQrKnihovnu().then(() => {
+      const qr = window.qrcode(0, 'M');
+      qr.addData(qrText(q));
+      qr.make();
+      el.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+    }).catch(() => { const b = body.querySelector('.qr-pay'); if (b) b.querySelector('.qr-code').remove(); });
   }
 
   // =====================================================================
