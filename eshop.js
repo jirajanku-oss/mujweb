@@ -137,7 +137,7 @@
       hotovo: 'Objednávku jsme přijali. Na adresu {email} vám brzy pošleme potvrzení s platebními údaji a termínem odeslání.',
       hotovoZakazka: 'Některé kusy vyrábíme na zakázku – termín dodání vám potvrdíme v e-mailu.',
       zdarma: 'zdarma', dleDohody: 'dle dohody', naDotaz: 'na dotaz',
-      puvodV: 'Vltavín pochází z jihočeské pánve.', puvodG: 'České granáty pocházejí z Podsedic.', rucne: 'Kameny ručně brousíme u nás v rodinné brusírně, šperk pro nás zhotovili spolupracující zlatníci. Posíláme ho v dárkové krabičce s certifikátem pravosti.',
+      puvodV: 'Vltavín pochází z jihočeské pánve.', puvodG: 'České granáty pocházejí z Podsedic.', rucne: 'Kámen jsme ručně vybrousili v naší rodinné brusírně, šperk zhotovil zlatník. Dostanete ho v dárkové krabičce s certifikátem pravosti.',
       info: 'Informace o produktu', popisBrzy: 'Podrobný popis brzy doplníme. Rádi vám cokoli upřesníme e-mailem nebo po telefonu.',
       material: 'Materiál', rozmer: 'Rozměr motivu (výška × šířka)', vaha: 'Váha', vyrobce: 'Výrobce',
       predchozi: 'Předchozí fotka', dalsi: 'Další fotka', foto: 'Fotka {a} z {b}'
@@ -165,7 +165,7 @@
       hotovo: 'We have received your order. We will soon send a confirmation with payment details and the shipping date to {email}.',
       hotovoZakazka: 'Some pieces are made to order – we will confirm the delivery date by e-mail.',
       zdarma: 'free', dleDohody: 'to be agreed', naDotaz: 'on request',
-      puvodV: 'The moldavite comes from the South Bohemian basin.', puvodG: 'The Czech garnets come from Podsedice.', rucne: 'The stones are hand-cut in our family workshop; the piece was made for us by partner goldsmiths. Sent in a gift box with a certificate of authenticity.',
+      puvodV: 'The moldavite comes from the South Bohemian basin.', puvodG: 'The Czech garnets come from Podsedice.', rucne: 'We hand-cut the stone in our family workshop and a goldsmith made the piece. It comes in a gift box with a certificate of authenticity.',
       info: 'Product information', popisBrzy: 'A detailed description is coming soon. We are happy to tell you more by e-mail or phone.',
       material: 'Material', rozmer: 'Motif size (H × W)', vaha: 'Weight', vyrobce: 'Maker',
       predchozi: 'Previous photo', dalsi: 'Next photo', foto: 'Photo {a} of {b}'
@@ -193,7 +193,7 @@
       hotovo: 'Wir haben Ihre Bestellung erhalten. Eine Bestätigung mit Zahlungsdaten und Versandtermin senden wir bald an {email}.',
       hotovoZakazka: 'Einige Stücke fertigen wir auf Bestellung – den Liefertermin bestätigen wir per E-Mail.',
       zdarma: 'kostenlos', dleDohody: 'nach Absprache', naDotaz: 'auf Anfrage',
-      puvodV: 'Der Moldavit stammt aus dem südböhmischen Becken.', puvodG: 'Die böhmischen Granate stammen aus Podsedice.', rucne: 'Die Steine schleifen wir in unserer Familienschleiferei von Hand, gefertigt wurde das Schmuckstück von Partner-Goldschmieden. Geliefert im Geschenketui mit Echtheitszertifikat.',
+      puvodV: 'Der Moldavit stammt aus dem südböhmischen Becken.', puvodG: 'Die böhmischen Granate stammen aus Podsedice.', rucne: 'Den Stein haben wir in unserer Familienschleiferei von Hand geschliffen, das Schmuckstück fertigte ein Goldschmied. Sie erhalten es im Geschenketui mit Echtheitszertifikat.',
       info: 'Produktinformationen', popisBrzy: 'Eine ausführliche Beschreibung folgt in Kürze. Gerne informieren wir Sie per E-Mail oder Telefon.',
       material: 'Material', rozmer: 'Motivgröße (H × B)', vaha: 'Gewicht', vyrobce: 'Hersteller',
       predchozi: 'Vorheriges Foto', dalsi: 'Nächstes Foto', foto: 'Foto {a} von {b}'
@@ -221,7 +221,7 @@
       hotovo: 'Objednávku sme prijali. Na adresu {email} vám čoskoro pošleme potvrdenie s platobnými údajmi a termínom odoslania.',
       hotovoZakazka: 'Niektoré kusy vyrábame na zákazku – termín dodania potvrdíme e-mailom.',
       zdarma: 'zadarmo', dleDohody: 'podľa dohody', naDotaz: 'na dopyt',
-      puvodV: 'Vltavín pochádza z juhočeskej panvy.', puvodG: 'České granáty pochádzajú z Podsedíc.', rucne: 'Kamene ručne brúsime u nás v rodinnej brusiarni, šperk pre nás zhotovili spolupracujúci zlatníci. Posielame ho v darčekovej krabičke s certifikátom pravosti.',
+      puvodV: 'Vltavín pochádza z juhočeskej panvy.', puvodG: 'České granáty pochádzajú z Podsedíc.', rucne: 'Kameň sme ručne vybrúsili v našej rodinnej brusiarni, šperk zhotovil zlatník. Dostanete ho v darčekovej krabičke s certifikátom pravosti.',
       info: 'Informácie o produkte', popisBrzy: 'Podrobný popis čoskoro doplníme. Radi vám všetko upresníme e-mailom alebo telefonicky.',
       material: 'Materiál', rozmer: 'Rozmer motívu (výška × šírka)', vaha: 'Hmotnosť', vyrobce: 'Výrobca',
       predchozi: 'Predchádzajúca fotka', dalsi: 'Ďalšia fotka', foto: 'Fotka {a} z {b}'
@@ -249,7 +249,7 @@
       hotovo: 'Otrzymaliśmy zamówienie. Wkrótce wyślemy na {email} potwierdzenie z danymi do płatności i terminem wysyłki.',
       hotovoZakazka: 'Niektóre sztuki wykonujemy na zamówienie – termin dostawy potwierdzimy e-mailem.',
       zdarma: 'gratis', dleDohody: 'do uzgodnienia', naDotaz: 'na zapytanie',
-      puvodV: 'Mołdawit pochodzi z basenu południowoczeskiego.', puvodG: 'Czeskie granaty pochodzą z Podsedic.', rucne: 'Kamienie szlifujemy ręcznie w naszej rodzinnej szlifierni, biżuterię wykonali dla nas współpracujący złotnicy. Wysyłana w ozdobnym pudełku z certyfikatem autentyczności.',
+      puvodV: 'Mołdawit pochodzi z basenu południowoczeskiego.', puvodG: 'Czeskie granaty pochodzą z Podsedic.', rucne: 'Kamień oszlifowaliśmy ręcznie w naszej rodzinnej szlifierni, a biżuterię wykonał złotnik. Otrzymasz ją w ozdobnym pudełku z certyfikatem autentyczności.',
       info: 'Informacje o produkcie', popisBrzy: 'Szczegółowy opis wkrótce. Chętnie odpowiemy na pytania e-mailem lub telefonicznie.',
       material: 'Materiał', rozmer: 'Rozmiar motywu (wys. × szer.)', vaha: 'Waga', vyrobce: 'Producent',
       predchozi: 'Poprzednie zdjęcie', dalsi: 'Następne zdjęcie', foto: 'Zdjęcie {a} z {b}'
