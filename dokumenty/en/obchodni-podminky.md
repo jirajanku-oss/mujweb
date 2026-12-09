@@ -62,7 +62,7 @@ The cash-on-delivery fee is shown in the cart before the order is sent.
 | Delivery method | Price |
 |---|---|
 | Personal collection in Přepeře near Turnov (time by prior arrangement) | free of charge |
-| Czech Post – Balíkovna pickup point or parcel box (Czech Republic) | shown in the cart |
+| Czech Post – Balíkovna pickup point or parcel box (Czech Republic; orders up to CZK 5,000 only) | shown in the cart |
 | Czech Post – parcel to hand (Czech Republic) | shown in the cart |
 | Czech Post – insured international parcel (Slovakia, Poland, Germany, Austria) | shown in the cart |
 | Delivery to other countries | stated by the Seller in the order confirmation |

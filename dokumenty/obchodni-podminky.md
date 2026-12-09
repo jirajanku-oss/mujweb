@@ -62,7 +62,7 @@ Poplatek za dobírku je uveden v košíku před odesláním objednávky.
 | Způsob dodání | Cena |
 |---|---|
 | Osobní převzetí v Přepeřích u Turnova (čas po předchozí domluvě) | zdarma |
-| Česká pošta – Balíkovna, výdejní místo nebo box (Česko) | uvedena v košíku |
+| Česká pošta – Balíkovna, výdejní místo nebo box (Česko; jen objednávky do 5 000 Kč) | uvedena v košíku |
 | Česká pošta – Balík Do ruky (Česko) | uvedena v košíku |
 | Česká pošta – pojištěný balík do zahraničí (Slovensko, Polsko, Německo, Rakousko) | uvedena v košíku |
 | Doprava do ostatních zemí | sdělí prodávající v potvrzení objednávky |

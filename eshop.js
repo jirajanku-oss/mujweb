@@ -817,7 +817,11 @@
 
   // ---------- DOPRAVA A PLATBA ----------
   const textVolby = v => v.text[jaz()] || v.text.cs;
-  const dopravyProZemi = z => DOPRAVA.filter(d => !d.zeme || d.zeme.includes(z));
+  // Balíkovna smí vézt šperky jen do celkové hodnoty 5 000 Kč (poštovní podmínky Balíkovna, čl. 6) –
+  // dražší objednávka nebo šperk s cenou na dotaz jde Balíkem Do ruky.
+  const LIMIT_BALIKOVNA = 5000;
+  const balikovnaJde = () => { const s = soucty(); return !jePoptavka() && s.czk <= LIMIT_BALIKOVNA; };
+  const dopravyProZemi = z => DOPRAVA.filter(d => (!d.zeme || d.zeme.includes(z)) && (!d.vydejniMisto || balikovnaJde()));
   const platbyProDopravu = d => PLATBA.filter(p => (!p.jen || p.jen.includes(d)) && (!p.nelze || !p.nelze.includes(d)));
   const cenaVolby = v => (v.czk === null ? tr('dleDohody') : v.czk === 0 ? tr('zdarma') : '+ ' + mena(v.czk, v.eur));
 
