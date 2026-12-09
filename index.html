@@ -2930,6 +2930,8 @@
       const z = new URLSearchParams(location.search).get('lang');
       if (z && JAZYKY[z]) return z;
       try { const u = localStorage.getItem('jazyk'); if (u && JAZYKY[u]) return u; } catch (e) { }
+      // Vyhledávače (Google, Seznam, Bing…) a náhledy odkazů vždy dostanou češtinu
+      if (/bot|crawl|spider|slurp|seznam|facebookexternalhit|whatsapp|Google-InspectionTool|Lighthouse/i.test(navigator.userAgent || '')) return 'cs';
       for (const l of (navigator.languages || [navigator.language || ''])) {
         const k = String(l).slice(0, 2).toLowerCase();
         if (JAZYKY[k]) return k;
