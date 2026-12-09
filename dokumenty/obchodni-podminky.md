@@ -1,6 +1,6 @@
 # Všeobecné obchodní podmínky
 
-Platné a účinné od 2. 12. 2026
+Platné a účinné od 9. 12. 2026
 
 ## 1. Úvodní ustanovení
 
