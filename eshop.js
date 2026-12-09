@@ -129,7 +129,7 @@
       mesto: 'Město', psc: 'PSČ', poznamka: 'Poznámka k objednávce', volitelne: '(nepovinné)',
       souhrn: 'Shrnutí',
       souhlas: 'Souhlasím s <a href="#dokument-obchodni-podminky" data-dok="obchodni-podminky">obchodními podmínkami</a> a beru na vědomí <a href="#dokument-ochrana-osobnich-udaju" data-dok="ochrana-osobnich-udaju">zpracování osobních údajů</a>.',
-      objednat: 'Objednat s povinností platby', odesilam: 'Odesílám…',
+      objednat: 'Objednat s povinností platby', poptat: 'Odeslat nezávaznou poptávku', poptavkaInfo: 'V košíku máte šperk s cenou na dotaz. Odeslání proto není závaznou objednávkou: cenu vám pošleme e-mailem a smlouva vznikne, až ji odsouhlasíte.', hotovoPoptavka: 'Poptávku jsme přijali. Cenu a další podrobnosti vám brzy pošleme na {email}. Kupní smlouva vznikne až po vašem souhlasu s cenou.', odesilam: 'Odesílám…',
       chybaPole: 'Vyplňte prosím označená pole.',
       chybaSouhlas: 'Pro odeslání objednávky je potřeba souhlas s obchodními podmínkami.',
       chybaOdeslani: 'Objednávku se nepodařilo odeslat. Zkuste to prosím znovu, nebo napište na {email}.',
@@ -157,7 +157,7 @@
       mesto: 'City', psc: 'Postcode', poznamka: 'Order note', volitelne: '(optional)',
       souhrn: 'Summary',
       souhlas: 'I agree to the <a href="#dokument-obchodni-podminky" data-dok="obchodni-podminky">terms and conditions</a> and acknowledge the <a href="#dokument-ochrana-osobnich-udaju" data-dok="ochrana-osobnich-udaju">privacy policy</a>.',
-      objednat: 'Order with obligation to pay', odesilam: 'Sending…',
+      objednat: 'Order with obligation to pay', poptat: 'Send a non-binding enquiry', poptavkaInfo: 'Your cart contains a piece priced on request. Sending it is therefore not a binding order: we will email you the price and the contract is concluded only once you accept it.', hotovoPoptavka: 'We have received your enquiry. We will soon send the price and details to {email}. The contract is concluded only once you accept the price.', odesilam: 'Sending…',
       chybaPole: 'Please fill in the highlighted fields.',
       chybaSouhlas: 'Please agree to the terms and conditions to place the order.',
       chybaOdeslani: 'The order could not be sent. Please try again or write to {email}.',
@@ -185,7 +185,7 @@
       mesto: 'Ort', psc: 'PLZ', poznamka: 'Anmerkung zur Bestellung', volitelne: '(optional)',
       souhrn: 'Übersicht',
       souhlas: 'Ich stimme den <a href="#dokument-obchodni-podminky" data-dok="obchodni-podminky">AGB</a> zu und nehme die <a href="#dokument-ochrana-osobnich-udaju" data-dok="ochrana-osobnich-udaju">Datenschutzerklärung</a> zur Kenntnis.',
-      objednat: 'Zahlungspflichtig bestellen', odesilam: 'Wird gesendet…',
+      objednat: 'Zahlungspflichtig bestellen', poptat: 'Unverbindliche Anfrage senden', poptavkaInfo: 'Im Warenkorb befindet sich ein Schmuckstück mit Preis auf Anfrage. Das Absenden ist daher keine verbindliche Bestellung: Wir senden Ihnen den Preis per E-Mail, der Vertrag kommt erst mit Ihrer Zustimmung zustande.', hotovoPoptavka: 'Wir haben Ihre Anfrage erhalten. Preis und Details senden wir bald an {email}. Der Vertrag kommt erst mit Ihrer Zustimmung zum Preis zustande.', odesilam: 'Wird gesendet…',
       chybaPole: 'Bitte füllen Sie die markierten Felder aus.',
       chybaSouhlas: 'Für die Bestellung ist die Zustimmung zu den AGB erforderlich.',
       chybaOdeslani: 'Die Bestellung konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie an {email}.',
@@ -213,7 +213,7 @@
       mesto: 'Mesto', psc: 'PSČ', poznamka: 'Poznámka k objednávke', volitelne: '(nepovinné)',
       souhrn: 'Zhrnutie',
       souhlas: 'Súhlasím s <a href="#dokument-obchodni-podminky" data-dok="obchodni-podminky">obchodnými podmienkami</a> a beriem na vedomie <a href="#dokument-ochrana-osobnich-udaju" data-dok="ochrana-osobnich-udaju">spracovanie osobných údajov</a>.',
-      objednat: 'Objednať s povinnosťou platby', odesilam: 'Odosielam…',
+      objednat: 'Objednať s povinnosťou platby', poptat: 'Odoslať nezáväzný dopyt', poptavkaInfo: 'V košíku máte šperk s cenou na dopyt. Odoslanie preto nie je záväznou objednávkou: cenu vám pošleme e-mailom a zmluva vznikne, až keď ju odsúhlasíte.', hotovoPoptavka: 'Dopyt sme prijali. Cenu a podrobnosti vám čoskoro pošleme na {email}. Kúpna zmluva vznikne až po vašom súhlase s cenou.', odesilam: 'Odosielam…',
       chybaPole: 'Vyplňte prosím označené polia.',
       chybaSouhlas: 'Na odoslanie objednávky je potrebný súhlas s obchodnými podmienkami.',
       chybaOdeslani: 'Objednávku sa nepodarilo odoslať. Skúste to prosím znova alebo napíšte na {email}.',
@@ -241,7 +241,7 @@
       mesto: 'Miasto', psc: 'Kod pocztowy', poznamka: 'Uwagi do zamówienia', volitelne: '(opcjonalnie)',
       souhrn: 'Podsumowanie',
       souhlas: 'Akceptuję <a href="#dokument-obchodni-podminky" data-dok="obchodni-podminky">regulamin</a> i przyjmuję do wiadomości <a href="#dokument-ochrana-osobnich-udaju" data-dok="ochrana-osobnich-udaju">politykę prywatności</a>.',
-      objednat: 'Zamawiam z obowiązkiem zapłaty', odesilam: 'Wysyłanie…',
+      objednat: 'Zamawiam z obowiązkiem zapłaty', poptat: 'Wyślij niewiążące zapytanie', poptavkaInfo: 'W koszyku jest biżuteria z ceną na zapytanie. Wysłanie nie jest więc wiążącym zamówieniem: cenę wyślemy e-mailem, a umowa zostanie zawarta dopiero po jej akceptacji.', hotovoPoptavka: 'Otrzymaliśmy zapytanie. Cenę i szczegóły wkrótce wyślemy na {email}. Umowa zostanie zawarta dopiero po akceptacji ceny.', odesilam: 'Wysyłanie…',
       chybaPole: 'Uzupełnij zaznaczone pola.',
       chybaSouhlas: 'Aby złożyć zamówienie, zaakceptuj regulamin.',
       chybaOdeslani: 'Nie udało się wysłać zamówienia. Spróbuj ponownie lub napisz na {email}.',
@@ -894,6 +894,7 @@
           <div style="margin-top:0.8rem">${souhrnHTML()}</div>
         </div>
 
+        ${jePoptavka() ? `<p class="order-note" style="margin:0.8rem 0;padding:0.7rem 0.9rem;border-left:3px solid #8b1a2b;background:rgba(139,26,43,0.06)">${H(tr('poptavkaInfo'))}</p>` : ''}
         <label class="order-check"><input type="checkbox" name="souhlas" required ${f.souhlas ? 'checked' : ''}><span>${tr('souhlas')}</span></label>
         <div class="captcha-box" id="captcha-objednavka"></div>
         <p class="form-error" id="obj-chyba" role="alert"></p>
@@ -901,7 +902,7 @@
 
     foot.innerHTML = `
       <div class="cart-sum total"><span>${H(tr('celkem'))}</span><strong>${H(mena(celkem().czkCelkem, celkem().eurCelkem))}</strong></div>
-      <button type="button" class="btn btn-primary" id="obj-odeslat">${H(tr('objednat'))}</button>
+      <button type="button" class="btn btn-primary" id="obj-odeslat">${H(tr(jePoptavka() ? 'poptat' : 'objednat'))}</button>
       <button type="button" class="btn btn-secondary cart-back">${H(tr('zpet'))}</button>`;
 
     const form = body.querySelector('form');
@@ -992,7 +993,7 @@
         body: JSON.stringify({
           access_key: klicEl ? klicEl.value : '',
           'h-captcha-response': captcha,
-          subject: `NOVÁ OBJEDNÁVKA ${cislo} – ${f.jmeno} – ${kc(c.czkCelkem)}`,
+          subject: `${jePoptavka() ? 'POPTÁVKA (cena na dotaz)' : 'NOVÁ OBJEDNÁVKA'} ${cislo} – ${f.jmeno} – ${kc(c.czkCelkem)}`,
           from_name: 'Web – objednávka',
           replyto: f.email,
           'Číslo objednávky': cislo,
@@ -1016,8 +1017,8 @@
       const v = await odp.json();
       if (!v.success) throw new Error(v.message || 'Odeslání se nezdařilo');
 
-      dokoncena = { cislo, email: f.email, zakazka, radky: kosik.map(r => ({ ...r })), souhrn: souhrnHTML() };
-      if (typeof gtag === 'function') gtag('event', 'purchase', { transaction_id: cislo, value: c.czkCelkem, currency: 'CZK' });
+      dokoncena = { cislo, email: f.email, zakazka, poptavka: jePoptavka(), radky: kosik.map(r => ({ ...r })), souhrn: souhrnHTML() };
+      if (!jePoptavka() && typeof gtag === 'function') gtag('event', 'purchase', { transaction_id: cislo, value: c.czkCelkem, currency: 'CZK' });
       kosik = [];
       uloz();
       formData.souhlas = false;
@@ -1030,10 +1031,12 @@
       const mail = emailProvozovatele();
       chyba.innerHTML = H(tr('chybaOdeslani', { email: '§' })).replace('§', `<a href="mailto:${H(mail)}">${H(mail)}</a>`);
       btn.disabled = false;
-      btn.textContent = tr('objednat');
+      btn.textContent = tr(jePoptavka() ? 'poptat' : 'objednat');
       try { if (window.hcaptcha && capEl.dataset.widget !== undefined) window.hcaptcha.reset(capEl.dataset.widget); } catch (er) { }
     }
   }
+
+  function jePoptavka(seznam) { return (seznam || kosik).some(r => { const u = udaje(r); return u.czk === null || u.czk === undefined; }); }
 
   function vykresliHotovo() {
     const o = dokoncena;
@@ -1041,7 +1044,7 @@
       <div class="order-done">
         <h3>✓ ${H(tr('dekujeme'))}</h3>
         <p>${H(tr('cisloObj'))}: <span class="order-no">${H(o.cislo)}</span></p>
-        <p>${H(tr('hotovo', { email: o.email }))}</p>
+        <p>${H(tr(o.poptavka ? 'hotovoPoptavka' : 'hotovo', { email: o.email }))}</p>
         ${o.zakazka ? `<p>${H(tr('hotovoZakazka'))}</p>` : ''}
         <div class="order-summary">
           ${o.radky.map((r, i) => radekHTML(r, i, false)).join('')}
